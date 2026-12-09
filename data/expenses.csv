@@ -1,0 +1,721 @@
+expense_id,date,employee_id,department,category,description,amount,receipt,approval
+DEMO-0001,2026-05-01,PERSON-001,Finance,Travel,Fictional travel purchase 1,190.92,yes,approved
+DEMO-0002,2026-05-02,PERSON-002,Finance,Meals,Fictional meals purchase 2,20.19,yes,approved
+DEMO-0003,2026-05-03,PERSON-003,Finance,Software,Fictional software purchase 3,195.24,yes,approved
+DEMO-0004,2026-05-04,PERSON-004,Finance,Training,Fictional training purchase 4,235.49,yes,approved
+DEMO-0005,2026-05-05,PERSON-005,Finance,Office Supplies,Fictional office supplies purchase 5,44.57,yes,approved
+DEMO-0006,2026-05-06,PERSON-006,Finance,Travel,Fictional travel purchase 6,227.89,yes,approved
+DEMO-0007,2026-05-07,PERSON-007,Finance,Meals,Fictional meals purchase 7,45.58,yes,approved
+DEMO-0008,2026-05-08,PERSON-008,Finance,Software,Fictional software purchase 8,372.41,yes,approved
+DEMO-0009,2026-05-09,PERSON-001,Finance,Training,Fictional training purchase 9,131.97,yes,pending
+DEMO-0010,2026-05-10,PERSON-002,Finance,Office Supplies,Fictional office supplies purchase 10,104.74,yes,approved
+DEMO-0011,2026-05-11,PERSON-003,Finance,Travel,Fictional travel purchase 11,598.02,no,approved
+DEMO-0012,2026-05-12,PERSON-004,Finance,Meals,Fictional meals purchase 12,22.41,yes,approved
+DEMO-0013,2026-05-13,PERSON-005,Finance,Software,Fictional software purchase 13,34.52,yes,approved
+DEMO-0014,2026-05-14,PERSON-006,Finance,Training,Fictional training purchase 14,136.40,yes,approved
+DEMO-0015,2026-05-15,PERSON-007,Finance,Office Supplies,Fictional office supplies purchase 15,43.82,yes,approved
+DEMO-0016,2026-05-16,PERSON-008,Finance,Travel,Fictional travel purchase 16,349.95,yes,approved
+DEMO-0017,2026-05-17,PERSON-001,Finance,Meals,Fictional meals purchase 17,177.59,yes,approved
+DEMO-0018,2026-05-18,PERSON-002,Finance,Software,Fictional software purchase 18,409.53,yes,pending
+DEMO-0019,2026-05-19,PERSON-003,Finance,Training,Fictional training purchase 19,92.39,yes,approved
+DEMO-0020,2026-05-20,PERSON-004,Finance,Office Supplies,Fictional office supplies purchase 20,99.95,yes,approved
+DEMO-0021,2026-05-01,PERSON-011,People,Travel,Fictional travel purchase 21,305.62,yes,approved
+DEMO-0022,2026-05-02,PERSON-012,People,Meals,Fictional meals purchase 22,149.46,no,approved
+DEMO-0023,2026-05-03,PERSON-013,People,Software,Fictional software purchase 23,159.46,yes,approved
+DEMO-0024,2026-05-04,PERSON-014,People,Training,Fictional training purchase 24,369.39,yes,approved
+DEMO-0025,2026-05-05,PERSON-015,People,Office Supplies,Fictional office supplies purchase 25,104.54,yes,approved
+DEMO-0026,2026-05-06,PERSON-016,People,Travel,Fictional travel purchase 26,409.63,yes,approved
+DEMO-0027,2026-05-07,PERSON-017,People,Meals,Fictional meals purchase 27,14.12,yes,pending
+DEMO-0028,2026-05-08,PERSON-018,People,Software,Fictional software purchase 28,119.63,yes,approved
+DEMO-0029,2026-05-09,PERSON-011,People,Training,Fictional training purchase 29,532.53,yes,approved
+DEMO-0030,2026-05-10,PERSON-012,People,Office Supplies,Fictional office supplies purchase 30,77.24,yes,approved
+DEMO-0031,2026-05-11,PERSON-013,People,Travel,Fictional travel purchase 31,490.97,yes,approved
+DEMO-0032,2026-05-12,PERSON-014,People,Meals,Fictional meals purchase 32,103.05,yes,approved
+DEMO-0033,2026-05-13,PERSON-015,People,Software,Fictional software purchase 33,116.89,no,approved
+DEMO-0034,2026-05-14,PERSON-016,People,Training,Fictional training purchase 34,216.10,yes,approved
+DEMO-0035,2026-05-15,PERSON-017,People,Office Supplies,Fictional office supplies purchase 35,133.09,yes,approved
+DEMO-0036,2026-05-16,PERSON-018,People,Travel,Fictional travel purchase 36,486.18,yes,pending
+DEMO-0037,2026-05-17,PERSON-011,People,Meals,Fictional meals purchase 37,45.49,yes,approved
+DEMO-0038,2026-05-18,PERSON-012,People,Software,Fictional software purchase 38,75.78,yes,approved
+DEMO-0039,2026-05-19,PERSON-013,People,Training,Fictional training purchase 39,323.98,yes,approved
+DEMO-0040,2026-05-20,PERSON-014,People,Office Supplies,Fictional office supplies purchase 40,23.84,yes,approved
+DEMO-0041,2026-05-01,PERSON-021,Operations,Travel,Fictional travel purchase 41,515.52,yes,approved
+DEMO-0042,2026-05-02,PERSON-022,Operations,Meals,Fictional meals purchase 42,124.70,yes,approved
+DEMO-0043,2026-05-03,PERSON-023,Operations,Software,Fictional software purchase 43,410.65,yes,approved
+DEMO-0044,2026-05-04,PERSON-024,Operations,Training,Fictional training purchase 44,248.35,no,approved
+DEMO-0045,2026-05-05,PERSON-025,Operations,Office Supplies,Fictional office supplies purchase 45,15.11,yes,pending
+DEMO-0046,2026-05-06,PERSON-026,Operations,Travel,Fictional travel purchase 46,647.17,yes,approved
+DEMO-0047,2026-05-07,PERSON-027,Operations,Meals,Fictional meals purchase 47,52.90,yes,approved
+DEMO-0048,2026-05-08,PERSON-028,Operations,Software,Fictional software purchase 48,263.07,yes,approved
+DEMO-0049,2026-05-09,PERSON-021,Operations,Training,Fictional training purchase 49,126.64,yes,approved
+DEMO-0050,2026-05-10,PERSON-022,Operations,Office Supplies,Fictional office supplies purchase 50,98.44,yes,approved
+DEMO-0051,2026-05-11,PERSON-023,Operations,Travel,Fictional travel purchase 51,429.27,yes,approved
+DEMO-0052,2026-05-12,PERSON-024,Operations,Meals,Fictional meals purchase 52,130.50,yes,approved
+DEMO-0053,2026-05-13,PERSON-025,Operations,Software,Fictional software purchase 53,,yes,approved
+DEMO-0054,2026-05-14,PERSON-026,Operations,Training,Fictional training purchase 54,201.01,yes,pending
+DEMO-0055,2026-05-15,PERSON-027,Operations,Office Supplies,Fictional office supplies purchase 55,123.43,no,approved
+DEMO-0056,2026-05-16,PERSON-028,Operations,Travel,Fictional travel purchase 56,136.16,yes,approved
+DEMO-0057,2026-05-17,PERSON-021,Operations,Meals,Fictional meals purchase 57,27.01,yes,approved
+DEMO-0058,2026-05-18,PERSON-022,Operations,Software,Fictional software purchase 58,164.35,yes,approved
+DEMO-0059,2026-05-19,PERSON-023,Operations,Training,Fictional training purchase 59,581.63,yes,approved
+DEMO-0060,2026-05-20,PERSON-024,Operations,Office Supplies,Fictional office supplies purchase 60,55.41,yes,approved
+DEMO-0061,2026-05-01,PERSON-031,Sales,Travel,Fictional travel purchase 61,149.58,yes,approved
+DEMO-0062,2026-05-02,PERSON-032,Sales,Meals,Fictional meals purchase 62,88.28,yes,approved
+DEMO-0063,2026-05-03,PERSON-033,Sales,Software,Fictional software purchase 63,81.19,yes,pending
+DEMO-0064,2026-05-04,PERSON-034,Sales,Training,Fictional training purchase 64,324.11,yes,approved
+DEMO-0065,2026-05-05,PERSON-035,Sales,Office Supplies,Fictional office supplies purchase 65,53.54,yes,approved
+DEMO-0066,2026-05-06,PERSON-036,Sales,Travel,Fictional travel purchase 66,639.29,no,approved
+DEMO-0067,2026-05-07,PERSON-037,Sales,Meals,Fictional meals purchase 67,-131.54,yes,approved
+DEMO-0068,2026-05-08,PERSON-038,Sales,Software,Fictional software purchase 68,121.59,yes,approved
+DEMO-0069,2026-05-09,PERSON-031,Sales,Training,Fictional training purchase 69,317.60,yes,approved
+DEMO-0070,2026-05-10,PERSON-032,Sales,Office Supplies,Fictional office supplies purchase 70,66.20,yes,approved
+DEMO-0071,2026-05-11,PERSON-033,Sales,Travel,Fictional travel purchase 71,319.60,yes,approved
+DEMO-0072,2026-05-12,PERSON-034,Sales,Meals,Fictional meals purchase 72,99.48,yes,pending
+DEMO-0073,2026-05-13,PERSON-035,Sales,Software,Fictional software purchase 73,61.79,yes,approved
+DEMO-0074,2026-05-14,PERSON-036,Sales,Training,Fictional training purchase 74,474.20,yes,approved
+DEMO-0075,2026-05-15,PERSON-037,Sales,Office Supplies,Fictional office supplies purchase 75,112.03,yes,approved
+DEMO-0076,2026-05-16,PERSON-038,Sales,Travel,Fictional travel purchase 76,269.31,yes,approved
+DEMO-0077,2026-05-17,PERSON-031,Sales,Meals,Fictional meals purchase 77,92.21,no,approved
+DEMO-0078,2026-05-18,PERSON-032,Sales,Software,Fictional software purchase 78,122.08,yes,approved
+DEMO-0079,2026-05-19,PERSON-033,Sales,Training,Fictional training purchase 79,not recorded,yes,approved
+DEMO-0080,2026-05-20,PERSON-034,Sales,Office Supplies,Fictional office supplies purchase 80,70.16,yes,approved
+DEMO-0081,2026-05-01,PERSON-041,Technology,Travel,Fictional travel purchase 81,398.82,yes,pending
+DEMO-0082,2026-05-02,PERSON-042,Technology,Meals,Fictional meals purchase 82,83.96,yes,approved
+DEMO-0083,2026-05-03,PERSON-043,Technology,Software,Fictional software purchase 83,227.52,yes,approved
+DEMO-0084,2026-05-04,PERSON-044,Technology,Training,Fictional training purchase 84,627.37,yes,approved
+DEMO-0085,2026-05-05,PERSON-045,Technology,Office Supplies,Fictional office supplies purchase 85,133.88,yes,approved
+DEMO-0086,2026-05-06,PERSON-046,Technology,Travel,Fictional travel purchase 86,118.31,yes,approved
+DEMO-0087,2026-05-07,PERSON-047,Technology,Meals,Fictional meals purchase 87,87.05,yes,approved
+DEMO-0088,2026-05-08,PERSON-048,Technology,Software,Fictional software purchase 88,36.03,no,approved
+DEMO-0089,2026-05-09,PERSON-041,Technology,Training,Fictional training purchase 89,602.59,yes,approved
+DEMO-0090,2026-05-10,PERSON-042,Technology,Office Supplies,Fictional office supplies purchase 90,59.68,yes,pending
+DEMO-0091,2026-05-11,PERSON-043,Technology,Travel,Fictional travel purchase 91,570.81,yes,approved
+DEMO-0092,2026-05-12,PERSON-044,Technology,Meals,Fictional meals purchase 92,99.73,yes,approved
+DEMO-0093,2026-05-13,PERSON-045,Technology,Software,Fictional software purchase 93,58.37,yes,approved
+DEMO-0094,2026-05-14,PERSON-046,Technology,Training,Fictional training purchase 94,213.26,yes,approved
+DEMO-0095,2026-05-15,PERSON-047,Technology,Office Supplies,Fictional office supplies purchase 95,100.92,yes,approved
+DEMO-0096,2026-05-16,PERSON-048,Technology,Travel,Fictional travel purchase 96,457.45,yes,approved
+DEMO-0096,2026-05-17,PERSON-041,Technology,Meals,Fictional meals purchase 97,81.67,yes,approved
+DEMO-0098,2026-05-18,PERSON-042,Technology,Software,Fictional software purchase 98,342.17,yes,approved
+DEMO-0099,2026-05-19,PERSON-043,Technology,Training,Fictional training purchase 99,334.28,no,pending
+DEMO-0100,2026-05-20,PERSON-044,Technology,Office Supplies,Fictional office supplies purchase 100,113.32,yes,approved
+DEMO-0101,2026-05-01,PERSON-051,Marketing,Travel,Fictional travel purchase 101,646.42,yes,approved
+DEMO-0102,2026-05-02,PERSON-052,Marketing,Meals,Fictional meals purchase 102,58.81,yes,approved
+DEMO-0103,2026-05-03,PERSON-053,Marketing,Software,Fictional software purchase 103,188.59,yes,approved
+DEMO-0104,2026-05-04,PERSON-054,Marketing,Training,Fictional training purchase 104,166.50,yes,approved
+DEMO-0105,2026-05-05,PERSON-055,Marketing,Office Supplies,Fictional office supplies purchase 105,48.40,yes,approved
+DEMO-0106,2026-05-06,PERSON-056,Marketing,Travel,Fictional travel purchase 106,,yes,approved
+DEMO-0107,2026-05-07,PERSON-057,Marketing,Meals,Fictional meals purchase 107,98.09,yes,approved
+DEMO-0108,2026-05-08,PERSON-058,Marketing,Software,Fictional software purchase 108,398.11,yes,pending
+DEMO-0109,2026-05-09,PERSON-051,Marketing,Training,Fictional training purchase 109,355.77,yes,approved
+DEMO-0110,2026-05-10,PERSON-052,Marketing,Office Supplies,Fictional office supplies purchase 110,103.60,no,approved
+DEMO-0111,2026-05-11,PERSON-053,Marketing,Travel,Fictional travel purchase 111,568.50,yes,approved
+DEMO-0112,2026-05-12,PERSON-054,Marketing,Meals,Fictional meals purchase 112,130.61,yes,approved
+DEMO-0113,2026-05-13,PERSON-055,Marketing,Software,Fictional software purchase 113,158.73,yes,approved
+DEMO-0114,2026-05-14,PERSON-056,Marketing,Training,Fictional training purchase 114,165.65,yes,approved
+DEMO-0115,2026-05-15,PERSON-057,Marketing,Office Supplies,Fictional office supplies purchase 115,91.48,yes,approved
+DEMO-0116,2026-05-16,PERSON-058,Marketing,Travel,Fictional travel purchase 116,691.86,yes,approved
+DEMO-0117,2026-05-17,PERSON-051,Marketing,Meals,Fictional meals purchase 117,41.78,yes,pending
+DEMO-0118,2026-05-18,PERSON-052,Marketing,Software,Fictional software purchase 118,45.87,yes,approved
+DEMO-0119,2026-05-19,PERSON-053,Marketing,Training,Fictional training purchase 119,639.33,yes,approved
+DEMO-0120,2026-05-20,PERSON-054,Marketing,Office Supplies,Fictional office supplies purchase 120,25.96,yes,approved
+DEMO-0121,2026-06-01,PERSON-001,Finance,Travel,Fictional travel purchase 121,245.33,no,approved
+DEMO-0122,2026-06-02,PERSON-002,Finance,Meals,Fictional meals purchase 122,64.42,yes,approved
+DEMO-0123,2026-06-03,PERSON-003,Finance,Software,Fictional software purchase 123,291.66,yes,approved
+DEMO-0124,2026-06-04,PERSON-004,Finance,Training,Fictional training purchase 124,465.86,yes,approved
+DEMO-0125,2026-06-05,PERSON-005,Finance,Office Supplies,Fictional office supplies purchase 125,18.40,yes,approved
+DEMO-0126,2026-06-06,PERSON-006,Finance,Travel,Fictional travel purchase 126,549.32,yes,pending
+DEMO-0127,2026-06-07,PERSON-007,Finance,Meals,Fictional meals purchase 127,137.04,yes,approved
+DEMO-0128,2026-06-08,PERSON-008,Finance,Software,Fictional software purchase 128,405.52,yes,approved
+DEMO-0129,2026-06-09,PERSON-001,Finance,Training,Fictional training purchase 129,381.74,yes,approved
+DEMO-0130,2026-06-10,PERSON-002,Finance,Office Supplies,Fictional office supplies purchase 130,94.69,yes,approved
+DEMO-0131,2026-06-11,PERSON-003,Finance,Travel,Fictional travel purchase 131,374.53,yes,approved
+DEMO-0132,2026-06-12,PERSON-004,Finance,Meals,Fictional meals purchase 132,15.76,no,approved
+DEMO-0133,2026-06-13,PERSON-005,Finance,Software,Fictional software purchase 133,90.07,yes,approved
+DEMO-0134,2026-06-14,PERSON-006,Finance,Training,Fictional training purchase 134,-521.76,yes,approved
+DEMO-0135,2026-06-15,PERSON-007,Finance,Office Supplies,Fictional office supplies purchase 135,95.97,yes,pending
+DEMO-0136,2026-06-16,PERSON-008,Finance,Travel,Fictional travel purchase 136,394.73,yes,approved
+DEMO-0137,2026-06-17,PERSON-001,Finance,Meals,Fictional meals purchase 137,123.46,yes,approved
+DEMO-0138,2026-06-18,PERSON-002,Finance,Software,Fictional software purchase 138,88.10,yes,approved
+DEMO-0139,2026-06-19,PERSON-003,Finance,Training,Fictional training purchase 139,267.34,yes,approved
+DEMO-0140,2026-06-20,PERSON-004,Finance,Office Supplies,Fictional office supplies purchase 140,79.23,yes,approved
+DEMO-0141,2026-06-01,PERSON-011,People,Travel,Fictional travel purchase 141,252.30,yes,approved
+DEMO-0142,2026-06-02,PERSON-012,People,Meals,Fictional meals purchase 142,160.67,yes,approved
+DEMO-0143,2026-06-03,PERSON-013,People,Software,Fictional software purchase 143,17.12,no,approved
+DEMO-0144,2026-06-04,PERSON-014,People,Training,Fictional training purchase 144,548.23,yes,pending
+DEMO-0145,2026-06-05,PERSON-015,People,Office Supplies,Fictional office supplies purchase 145,125.91,yes,approved
+DEMO-0146,2026-06-06,PERSON-016,People,Travel,Fictional travel purchase 146,390.22,yes,approved
+DEMO-0147,2026-06-07,PERSON-017,People,Meals,Fictional meals purchase 147,176.03,yes,approved
+DEMO-0148,2026-06-08,PERSON-018,People,Software,Fictional software purchase 148,132.08,yes,approved
+DEMO-0149,2026-06-09,PERSON-011,People,Training,Fictional training purchase 149,407.71,yes,approved
+DEMO-0150,2026-06-10,PERSON-012,People,Office Supplies,Fictional office supplies purchase 150,25.43,yes,approved
+DEMO-0151,2026-06-11,PERSON-013,People,Travel,Fictional travel purchase 151,436.17,yes,approved
+DEMO-0152,2026-06-12,PERSON-014,People,Meals,Fictional meals purchase 152,178.35,yes,approved
+DEMO-0153,2026-06-13,PERSON-015,People,Software,Fictional software purchase 153,414.09,yes,pending
+DEMO-0154,2026-06-14,PERSON-016,People,Training,Fictional training purchase 154,205.35,no,approved
+DEMO-0155,2026-06-15,PERSON-017,People,Office Supplies,Fictional office supplies purchase 155,33.04,yes,approved
+DEMO-0156,2026-06-16,PERSON-018,People,Travel,Fictional travel purchase 156,535.09,yes,approved
+DEMO-0157,2026-06-17,PERSON-011,People,Meals,Fictional meals purchase 157,64.93,yes,approved
+DEMO-0158,2026-06-18,PERSON-012,People,Software,Fictional software purchase 158,not recorded,yes,approved
+DEMO-0159,2026-06-19,PERSON-013,People,Training,Fictional training purchase 159,,yes,approved
+DEMO-0160,2026-06-20,PERSON-014,People,Office Supplies,Fictional office supplies purchase 160,94.89,yes,approved
+DEMO-0161,2026-06-01,PERSON-021,Operations,Travel,Fictional travel purchase 161,45.74,yes,approved
+DEMO-0162,2026-06-02,PERSON-022,Operations,Meals,Fictional meals purchase 162,118.21,yes,pending
+DEMO-0163,2026-06-03,PERSON-023,Operations,Software,Fictional software purchase 163,335.21,yes,approved
+DEMO-0164,2026-06-04,PERSON-024,Operations,Training,Fictional training purchase 164,87.76,yes,approved
+DEMO-0165,2026-06-05,PERSON-025,Operations,Office Supplies,Fictional office supplies purchase 165,26.32,no,approved
+DEMO-0166,2026-06-06,PERSON-026,Operations,Travel,Fictional travel purchase 166,520.76,yes,approved
+DEMO-0167,2026-06-07,PERSON-027,Operations,Meals,Fictional meals purchase 167,112.76,yes,approved
+DEMO-0168,2026-06-08,PERSON-028,Operations,Software,Fictional software purchase 168,171.92,yes,approved
+DEMO-0169,2026-06-09,PERSON-021,Operations,Training,Fictional training purchase 169,112.96,yes,approved
+DEMO-0170,2026-06-10,PERSON-022,Operations,Office Supplies,Fictional office supplies purchase 170,47.46,yes,approved
+DEMO-0171,2026-06-11,PERSON-023,Operations,Travel,Fictional travel purchase 171,788.64,yes,pending
+DEMO-0172,2026-06-12,PERSON-024,Operations,Meals,Fictional meals purchase 172,37.80,yes,approved
+DEMO-0173,2026-06-13,PERSON-025,Operations,Software,Fictional software purchase 173,71.13,yes,approved
+DEMO-0174,2026-06-14,PERSON-026,Operations,Training,Fictional training purchase 174,554.66,yes,approved
+DEMO-0175,2026-06-15,PERSON-027,Operations,Office Supplies,Fictional office supplies purchase 175,87.62,yes,approved
+DEMO-0176,2026-06-16,PERSON-028,Operations,Travel,Fictional travel purchase 176,135.71,no,approved
+DEMO-0177,2026-06-17,PERSON-021,Operations,Meals,Fictional meals purchase 177,53.20,yes,approved
+DEMO-0178,2026-06-18,PERSON-022,Operations,Software,Fictional software purchase 178,99.14,yes,approved
+DEMO-0179,2026-06-19,PERSON-023,Operations,Training,Fictional training purchase 179,507.37,yes,approved
+DEMO-0180,2026-06-20,PERSON-024,Operations,Office Supplies,Fictional office supplies purchase 180,85.87,yes,pending
+DEMO-0181,2026-06-01,PERSON-031,Sales,Travel,Fictional travel purchase 181,765.63,yes,approved
+DEMO-0182,2026-06-02,PERSON-032,Sales,Meals,Fictional meals purchase 182,66.10,yes,approved
+DEMO-0183,2026-06-03,PERSON-033,Sales,Software,Fictional software purchase 183,188.70,yes,approved
+DEMO-0184,2026-06-04,PERSON-034,Sales,Training,Fictional training purchase 184,420.81,yes,approved
+DEMO-0185,2026-06-05,PERSON-035,Sales,Office Supplies,Fictional office supplies purchase 185,107.38,yes,approved
+DEMO-0186,2026-06-06,PERSON-036,Sales,Travel,Fictional travel purchase 186,599.61,yes,approved
+DEMO-0187,2026-06-07,PERSON-037,Sales,Meals,Fictional meals purchase 187,81.40,no,approved
+DEMO-0188,2026-06-08,PERSON-038,Sales,Software,Fictional software purchase 188,368.43,yes,approved
+DEMO-0189,2026-06-09,PERSON-031,Sales,Training,Fictional training purchase 189,569.97,yes,pending
+DEMO-0190,2026-06-10,PERSON-032,Sales,Office Supplies,Fictional office supplies purchase 190,127.59,yes,approved
+DEMO-0191,2026-06-11,PERSON-033,Sales,Travel,Fictional travel purchase 191,308.65,yes,approved
+DEMO-0192,2026-06-12,PERSON-034,Sales,Meals,Fictional meals purchase 192,114.14,yes,approved
+DEMO-0193,2026-06-13,PERSON-035,Sales,Software,Fictional software purchase 193,276.48,yes,approved
+DEMO-0193,2026-06-14,PERSON-036,Sales,Training,Fictional training purchase 194,515.19,yes,approved
+DEMO-0195,2026-06-15,PERSON-037,Sales,Office Supplies,Fictional office supplies purchase 195,114.47,yes,approved
+DEMO-0196,2026-06-16,PERSON-038,Sales,Travel,Fictional travel purchase 196,534.44,yes,approved
+DEMO-0197,2026-06-17,PERSON-031,Sales,Meals,Fictional meals purchase 197,155.55,yes,approved
+DEMO-0198,2026-06-18,PERSON-032,Sales,Software,Fictional software purchase 198,354.19,no,pending
+DEMO-0199,2026-06-19,PERSON-033,Sales,Training,Fictional training purchase 199,370.88,yes,approved
+DEMO-0200,2026-06-20,PERSON-034,Sales,Office Supplies,Fictional office supplies purchase 200,27.82,yes,approved
+DEMO-0201,2026-06-01,PERSON-041,Technology,Travel,Fictional travel purchase 201,-369.93,yes,approved
+DEMO-0202,2026-06-02,PERSON-042,Technology,Meals,Fictional meals purchase 202,85.62,yes,approved
+DEMO-0203,2026-06-03,PERSON-043,Technology,Software,Fictional software purchase 203,56.96,yes,approved
+DEMO-0204,2026-06-04,PERSON-044,Technology,Training,Fictional training purchase 204,296.56,yes,approved
+DEMO-0205,2026-06-05,PERSON-045,Technology,Office Supplies,Fictional office supplies purchase 205,11.44,yes,approved
+DEMO-0206,2026-06-06,PERSON-046,Technology,Travel,Fictional travel purchase 206,816.10,yes,approved
+DEMO-0207,2026-06-07,PERSON-047,Technology,Meals,Fictional meals purchase 207,87.40,yes,pending
+DEMO-0208,2026-06-08,PERSON-048,Technology,Software,Fictional software purchase 208,400.64,yes,approved
+DEMO-0209,2026-06-09,PERSON-041,Technology,Training,Fictional training purchase 209,219.32,no,approved
+DEMO-0210,2026-06-10,PERSON-042,Technology,Office Supplies,Fictional office supplies purchase 210,9.17,yes,approved
+DEMO-0211,2026-06-31,PERSON-043,Technology,Travel,Fictional travel purchase 211,138.05,yes,approved
+DEMO-0212,2026-06-12,PERSON-044,Technology,Meals,Fictional meals purchase 212,,yes,approved
+DEMO-0213,2026-06-13,PERSON-045,Technology,Software,Fictional software purchase 213,165.03,yes,approved
+DEMO-0214,2026-06-14,PERSON-046,Technology,Training,Fictional training purchase 214,119.17,yes,approved
+DEMO-0215,2026-06-15,PERSON-047,Technology,Office Supplies,Fictional office supplies purchase 215,13.14,yes,approved
+DEMO-0216,2026-06-16,PERSON-048,Technology,Travel,Fictional travel purchase 216,478.09,yes,pending
+DEMO-0217,2026-06-17,PERSON-041,Technology,Meals,Fictional meals purchase 217,35.21,yes,approved
+DEMO-0218,2026-06-18,PERSON-042,Technology,Software,Fictional software purchase 218,351.95,yes,approved
+DEMO-0219,2026-06-19,PERSON-043,Technology,Training,Fictional training purchase 219,230.97,yes,approved
+DEMO-0220,2026-06-20,PERSON-044,Technology,Office Supplies,Fictional office supplies purchase 220,53.62,no,approved
+DEMO-0221,2026-06-01,PERSON-051,Marketing,Travel,Fictional travel purchase 221,681.24,yes,approved
+DEMO-0222,2026-06-02,PERSON-052,Marketing,Meals,Fictional meals purchase 222,82.20,yes,approved
+DEMO-0223,2026-06-03,PERSON-053,Marketing,Software,Fictional software purchase 223,368.39,yes,approved
+DEMO-0224,2026-06-04,PERSON-054,Marketing,Training,Fictional training purchase 224,161.71,yes,approved
+DEMO-0225,2026-06-05,PERSON-055,Marketing,Office Supplies,Fictional office supplies purchase 225,126.51,yes,pending
+DEMO-0226,2026-06-06,PERSON-056,Marketing,Travel,Fictional travel purchase 226,793.47,yes,approved
+DEMO-0227,2026-06-07,PERSON-057,Marketing,Meals,Fictional meals purchase 227,166.88,yes,approved
+DEMO-0228,2026-06-08,PERSON-058,Marketing,Software,Fictional software purchase 228,174.25,yes,approved
+DEMO-0229,2026-06-09,PERSON-051,Marketing,Training,Fictional training purchase 229,589.20,yes,approved
+DEMO-0230,2026-06-10,PERSON-052,Marketing,Office Supplies,Fictional office supplies purchase 230,85.49,yes,approved
+DEMO-0231,2026-06-11,PERSON-053,Marketing,Travel,Fictional travel purchase 231,578.54,no,approved
+DEMO-0232,2026-06-12,PERSON-054,Marketing,Meals,Fictional meals purchase 232,74.39,yes,approved
+DEMO-0233,2026-06-13,PERSON-055,Marketing,Software,Fictional software purchase 233,76.81,yes,approved
+DEMO-0234,2026-06-14,PERSON-056,Marketing,Training,Fictional training purchase 234,138.52,yes,pending
+DEMO-0235,2026-06-15,PERSON-057,Marketing,Office Supplies,Fictional office supplies purchase 235,115.96,yes,approved
+DEMO-0236,2026-06-16,PERSON-058,Marketing,Travel,Fictional travel purchase 236,609.98,yes,approved
+DEMO-0237,2026-06-17,PERSON-051,Marketing,Meals,Fictional meals purchase 237,not recorded,yes,approved
+DEMO-0238,2026-06-18,PERSON-052,Marketing,Software,Fictional software purchase 238,292.59,yes,approved
+DEMO-0239,2026-06-19,PERSON-053,Marketing,Training,Fictional training purchase 239,344.41,yes,approved
+DEMO-0240,2026-06-20,PERSON-054,Marketing,Office Supplies,Fictional office supplies purchase 240,84.51,yes,approved
+DEMO-0241,2026-07-01,PERSON-001,Finance,Travel,Fictional travel purchase 241,116.00,yes,approved
+DEMO-0242,2026-07-02,PERSON-002,Finance,Meals,Fictional meals purchase 242,44.24,no,approved
+DEMO-0243,2026-07-03,PERSON-003,Finance,Software,Fictional software purchase 243,54.72,yes,pending
+DEMO-0244,2026-07-04,PERSON-004,Finance,Training,Fictional training purchase 244,338.86,yes,approved
+DEMO-0245,2026-07-05,PERSON-005,Finance,Office Supplies,Fictional office supplies purchase 245,127.31,yes,approved
+DEMO-0246,2026-07-06,PERSON-006,Finance,Travel,Fictional travel purchase 246,489.73,yes,approved
+DEMO-0247,2026-07-07,PERSON-007,Finance,Meals,Fictional meals purchase 247,47.80,yes,approved
+DEMO-0248,2026-07-08,PERSON-008,Finance,Software,Fictional software purchase 248,177.95,yes,approved
+DEMO-0249,2026-07-09,PERSON-001,Finance,Training,Fictional training purchase 249,200.56,yes,approved
+DEMO-0250,2026-07-10,PERSON-002,Finance,Office Supplies,Fictional office supplies purchase 250,39.16,yes,approved
+DEMO-0251,2026-07-11,PERSON-003,Finance,Travel,Fictional travel purchase 251,747.92,yes,approved
+DEMO-0252,2026-07-12,PERSON-004,Finance,Meals,Fictional meals purchase 252,159.00,yes,pending
+DEMO-0253,2026-07-13,PERSON-005,Finance,Software,Fictional software purchase 253,106.86,no,approved
+DEMO-0254,2026-07-14,PERSON-006,Finance,Training,Fictional training purchase 254,351.48,yes,approved
+DEMO-0255,2026-07-15,PERSON-007,Finance,Office Supplies,Fictional office supplies purchase 255,38.06,yes,approved
+DEMO-0256,2026-07-16,PERSON-008,Finance,Travel,Fictional travel purchase 256,410.09,yes,approved
+DEMO-0257,2026-07-17,PERSON-001,Finance,Meals,Fictional meals purchase 257,163.59,yes,approved
+DEMO-0258,2026-07-18,PERSON-002,Finance,Software,Fictional software purchase 258,178.71,yes,approved
+DEMO-0259,2026-07-19,PERSON-003,Finance,Training,Fictional training purchase 259,648.10,yes,approved
+DEMO-0260,2026-07-20,PERSON-004,Finance,Office Supplies,Fictional office supplies purchase 260,20.35,yes,approved
+DEMO-0261,2026-07-01,PERSON-011,People,Travel,Fictional travel purchase 261,625.82,yes,pending
+DEMO-0262,2026-07-02,PERSON-012,People,Meals,Fictional meals purchase 262,44.08,yes,approved
+DEMO-0263,2026-07-03,PERSON-013,People,Software,Fictional software purchase 263,48.15,yes,approved
+DEMO-0264,2026-07-04,PERSON-014,People,Training,Fictional training purchase 264,502.38,no,approved
+DEMO-0265,2026-07-05,PERSON-015,People,Office Supplies,Fictional office supplies purchase 265,,yes,approved
+DEMO-0266,2026-07-06,PERSON-016,People,Travel,Fictional travel purchase 266,64.34,yes,approved
+DEMO-0267,2026-07-07,PERSON-017,People,Meals,Fictional meals purchase 267,42.56,yes,approved
+DEMO-0268,2026-07-08,PERSON-018,People,Software,Fictional software purchase 268,-169.91,yes,approved
+DEMO-0269,2026-07-09,PERSON-011,People,Training,Fictional training purchase 269,183.99,yes,approved
+DEMO-0270,2026-07-10,PERSON-012,People,Office Supplies,Fictional office supplies purchase 270,74.58,yes,pending
+DEMO-0271,2026-07-11,PERSON-013,People,Travel,Fictional travel purchase 271,681.53,yes,approved
+DEMO-0272,2026-07-12,PERSON-014,People,Meals,Fictional meals purchase 272,169.73,yes,approved
+DEMO-0273,2026-07-13,PERSON-015,People,Software,Fictional software purchase 273,155.08,yes,approved
+DEMO-0274,2026-07-14,PERSON-016,People,Training,Fictional training purchase 274,641.65,yes,approved
+DEMO-0275,2026-07-15,PERSON-017,People,Office Supplies,Fictional office supplies purchase 275,73.70,no,approved
+DEMO-0276,2026-07-16,PERSON-018,People,Travel,Fictional travel purchase 276,121.85,yes,approved
+DEMO-0277,2026-07-17,PERSON-011,People,Meals,Fictional meals purchase 277,65.94,yes,approved
+DEMO-0278,2026-07-18,PERSON-012,People,Software,Fictional software purchase 278,263.36,yes,approved
+DEMO-0279,2026-07-19,PERSON-013,People,Training,Fictional training purchase 279,76.41,yes,pending
+DEMO-0280,2026-07-20,PERSON-014,People,Office Supplies,Fictional office supplies purchase 280,71.96,yes,approved
+DEMO-0281,2026-07-01,PERSON-021,Operations,Travel,Fictional travel purchase 281,392.60,yes,approved
+DEMO-0282,2026-07-02,PERSON-022,Operations,Meals,Fictional meals purchase 282,161.09,yes,approved
+DEMO-0283,2026-07-03,PERSON-023,Operations,Software,Fictional software purchase 283,201.94,yes,approved
+DEMO-0284,2026-07-04,PERSON-024,Operations,Training,Fictional training purchase 284,352.22,yes,approved
+DEMO-0285,2026-07-05,PERSON-025,Operations,Office Supplies,Fictional office supplies purchase 285,122.12,yes,approved
+DEMO-0286,2026-07-06,PERSON-026,Operations,Travel,Fictional travel purchase 286,773.45,no,approved
+DEMO-0287,2026-07-07,PERSON-027,Operations,Meals,Fictional meals purchase 287,171.47,yes,approved
+DEMO-0288,2026-07-08,PERSON-028,Operations,Software,Fictional software purchase 288,116.44,yes,pending
+DEMO-0289,2026-07-09,PERSON-021,Operations,Training,Fictional training purchase 289,199.45,yes,approved
+DEMO-0290,2026-07-10,PERSON-022,Operations,Office Supplies,Fictional office supplies purchase 290,56.61,yes,approved
+DEMO-0290,2026-07-11,PERSON-023,Operations,Travel,Fictional travel purchase 291,330.34,yes,approved
+DEMO-0292,2026-07-12,PERSON-024,Operations,Meals,Fictional meals purchase 292,31.16,yes,approved
+DEMO-0293,2026-07-13,PERSON-025,Operations,Software,Fictional software purchase 293,394.57,yes,approved
+DEMO-0294,2026-07-14,PERSON-026,Operations,Training,Fictional training purchase 294,557.17,yes,approved
+DEMO-0295,2026-07-15,PERSON-027,Operations,Office Supplies,Fictional office supplies purchase 295,96.83,yes,approved
+DEMO-0296,2026-07-16,PERSON-028,Operations,Travel,Fictional travel purchase 296,124.89,yes,approved
+DEMO-0297,2026-07-17,PERSON-021,Operations,Meals,Fictional meals purchase 297,114.76,no,pending
+DEMO-0298,2026-07-18,PERSON-022,Operations,Software,Fictional software purchase 298,52.46,yes,approved
+DEMO-0299,2026-07-19,PERSON-023,Operations,Training,Fictional training purchase 299,107.86,yes,approved
+DEMO-0300,2026-07-20,PERSON-024,Operations,Office Supplies,Fictional office supplies purchase 300,103.71,yes,approved
+DEMO-0301,2026-07-01,PERSON-031,Sales,Travel,Fictional travel purchase 301,669.93,yes,approved
+DEMO-0302,2026-07-02,PERSON-032,Sales,Meals,Fictional meals purchase 302,176.77,yes,approved
+DEMO-0303,2026-07-03,PERSON-033,Sales,Software,Fictional software purchase 303,363.07,yes,approved
+DEMO-0304,2026-07-04,PERSON-034,Sales,Training,Fictional training purchase 304,178.17,yes,approved
+DEMO-0305,2026-07-05,PERSON-035,Sales,Office Supplies,Fictional office supplies purchase 305,17.31,yes,approved
+DEMO-0306,2026-07-06,PERSON-036,Sales,Travel,Fictional travel purchase 306,710.62,yes,pending
+DEMO-0307,2026-07-07,PERSON-037,Sales,Meals,Fictional meals purchase 307,38.25,yes,approved
+DEMO-0308,2026-07-08,PERSON-038,Sales,Software,Fictional software purchase 308,136.78,no,approved
+DEMO-0309,2026-07-09,PERSON-031,Sales,Training,Fictional training purchase 309,119.90,yes,approved
+DEMO-0310,2026-07-10,PERSON-032,Sales,Office Supplies,Fictional office supplies purchase 310,105.49,yes,approved
+DEMO-0311,2026-07-11,PERSON-033,Sales,Travel,Fictional travel purchase 311,134.07,yes,approved
+DEMO-0312,2026-07-12,PERSON-034,Sales,Meals,Fictional meals purchase 312,89.07,yes,approved
+DEMO-0313,2026-07-13,PERSON-035,Sales,Software,Fictional software purchase 313,279.61,yes,approved
+DEMO-0314,2026-07-14,PERSON-036,Sales,Training,Fictional training purchase 314,153.56,yes,approved
+DEMO-0315,2026-07-15,PERSON-037,Sales,Office Supplies,Fictional office supplies purchase 315,101.33,yes,pending
+DEMO-0316,2026-07-16,PERSON-038,Sales,Travel,Fictional travel purchase 316,not recorded,yes,approved
+DEMO-0317,2026-07-17,PERSON-031,Sales,Meals,Fictional meals purchase 317,25.02,yes,approved
+DEMO-0318,2026-07-18,PERSON-032,Sales,Software,Fictional software purchase 318,,yes,approved
+DEMO-0319,2026-07-19,PERSON-033,Sales,Training,Fictional training purchase 319,349.74,no,approved
+DEMO-0320,2026-07-20,PERSON-034,Sales,Office Supplies,Fictional office supplies purchase 320,115.70,yes,approved
+DEMO-0321,2026-07-01,PERSON-041,Technology,Travel,Fictional travel purchase 321,810.03,yes,approved
+DEMO-0322,2026-07-02,PERSON-042,Technology,Meals,Fictional meals purchase 322,115.66,yes,approved
+DEMO-0323,2026-07-03,PERSON-043,Technology,Software,Fictional software purchase 323,185.89,yes,approved
+DEMO-0324,2026-07-04,PERSON-044,Technology,Training,Fictional training purchase 324,208.86,yes,pending
+DEMO-0325,2026-07-05,PERSON-045,Technology,Office Supplies,Fictional office supplies purchase 325,117.72,yes,approved
+DEMO-0326,2026-07-06,PERSON-046,Technology,Travel,Fictional travel purchase 326,456.80,yes,approved
+DEMO-0327,2026-07-07,PERSON-047,Technology,Meals,Fictional meals purchase 327,90.21,yes,approved
+DEMO-0328,2026-07-08,PERSON-048,Technology,Software,Fictional software purchase 328,189.07,yes,approved
+DEMO-0329,2026-07-09,PERSON-041,Technology,Training,Fictional training purchase 329,334.38,yes,approved
+DEMO-0330,2026-07-10,PERSON-042,Technology,Office Supplies,Fictional office supplies purchase 330,29.44,no,approved
+DEMO-0331,2026-07-11,PERSON-043,Technology,Travel,Fictional travel purchase 331,438.21,yes,approved
+DEMO-0332,2026-07-12,PERSON-044,Technology,Meals,Fictional meals purchase 332,161.82,yes,approved
+DEMO-0333,2026-07-13,PERSON-045,Technology,Software,Fictional software purchase 333,222.20,yes,pending
+DEMO-0334,2026-07-14,PERSON-046,Technology,Training,Fictional training purchase 334,567.74,yes,approved
+DEMO-0335,2026-07-15,PERSON-047,Technology,Office Supplies,Fictional office supplies purchase 335,-19.88,yes,approved
+DEMO-0336,2026-07-16,PERSON-048,Technology,Travel,Fictional travel purchase 336,57.20,yes,approved
+DEMO-0337,2026-07-17,PERSON-041,Technology,Meals,Fictional meals purchase 337,162.17,yes,approved
+DEMO-0338,2026-07-18,PERSON-042,Technology,Software,Fictional software purchase 338,383.96,yes,approved
+DEMO-0339,2026-07-19,PERSON-043,Technology,Training,Fictional training purchase 339,140.52,yes,approved
+DEMO-0340,2026-07-20,PERSON-044,Technology,Office Supplies,Fictional office supplies purchase 340,20.00,yes,approved
+DEMO-0341,2026-07-01,PERSON-051,Marketing,Travel,Fictional travel purchase 341,749.68,no,approved
+DEMO-0342,2026-07-02,PERSON-052,Marketing,Meals,Fictional meals purchase 342,81.84,yes,pending
+DEMO-0343,2026-07-03,PERSON-053,Marketing,Software,Fictional software purchase 343,346.53,yes,approved
+DEMO-0344,2026-07-04,PERSON-054,Marketing,Training,Fictional training purchase 344,248.80,yes,approved
+DEMO-0345,2026-07-05,PERSON-055,Marketing,Office Supplies,Fictional office supplies purchase 345,29.70,yes,approved
+DEMO-0346,2026-07-06,PERSON-056,Marketing,Travel,Fictional travel purchase 346,502.45,yes,approved
+DEMO-0347,2026-07-07,PERSON-057,Marketing,Meals,Fictional meals purchase 347,34.54,yes,approved
+DEMO-0348,2026-07-08,PERSON-058,Marketing,Software,Fictional software purchase 348,175.09,yes,approved
+DEMO-0349,2026-07-09,PERSON-051,Marketing,Training,Fictional training purchase 349,317.17,yes,approved
+DEMO-0350,2026-07-10,PERSON-052,Marketing,Office Supplies,Fictional office supplies purchase 350,54.69,yes,approved
+DEMO-0351,2026-07-11,PERSON-053,Marketing,Travel,Fictional travel purchase 351,251.76,yes,pending
+DEMO-0352,2026-07-12,PERSON-054,Marketing,Meals,Fictional meals purchase 352,155.58,no,approved
+DEMO-0353,2026-07-13,PERSON-055,Marketing,Software,Fictional software purchase 353,371.00,yes,approved
+DEMO-0354,2026-07-14,PERSON-056,Marketing,Training,Fictional training purchase 354,536.07,yes,approved
+DEMO-0355,2026-07-15,PERSON-057,Marketing,Office Supplies,Fictional office supplies purchase 355,57.56,yes,approved
+DEMO-0356,2026-07-16,PERSON-058,Marketing,Travel,Fictional travel purchase 356,846.73,yes,approved
+DEMO-0357,2026-07-17,PERSON-051,Marketing,Meals,Fictional meals purchase 357,14.56,yes,approved
+DEMO-0358,2026-07-18,PERSON-052,Marketing,Software,Fictional software purchase 358,378.46,yes,approved
+DEMO-0359,2026-07-19,PERSON-053,Marketing,Training,Fictional training purchase 359,271.20,yes,approved
+DEMO-0360,2026-07-20,PERSON-054,Marketing,Office Supplies,Fictional office supplies purchase 360,116.68,yes,pending
+DEMO-0361,2026-08-01,PERSON-001,Finance,Travel,Fictional travel purchase 361,180.77,yes,approved
+DEMO-0362,2026-08-02,PERSON-002,Finance,Meals,Fictional meals purchase 362,56.00,yes,approved
+DEMO-0363,2026-08-03,PERSON-003,Finance,Software,Fictional software purchase 363,188.32,no,approved
+DEMO-0364,2026-08-04,PERSON-004,Finance,Training,Fictional training purchase 364,150.64,yes,approved
+DEMO-0365,2026-08-05,PERSON-005,Finance,Office Supplies,Fictional office supplies purchase 365,25.53,yes,approved
+DEMO-0366,2026-08-06,PERSON-006,Finance,Travel,Fictional travel purchase 366,770.12,yes,approved
+DEMO-0367,2026-08-07,PERSON-007,Finance,Meals,Fictional meals purchase 367,62.93,yes,approved
+DEMO-0368,2026-08-08,PERSON-008,Finance,Software,Fictional software purchase 368,193.48,yes,approved
+DEMO-0369,2026-08-09,PERSON-001,Finance,Training,Fictional training purchase 369,259.65,yes,pending
+DEMO-0370,2026-08-10,PERSON-002,Finance,Office Supplies,Fictional office supplies purchase 370,107.09,yes,approved
+DEMO-0371,2026-08-11,PERSON-003,Finance,Travel,Fictional travel purchase 371,,yes,approved
+DEMO-0372,2026-08-12,PERSON-004,Finance,Meals,Fictional meals purchase 372,124.35,yes,approved
+DEMO-0373,2026-08-13,PERSON-005,Finance,Software,Fictional software purchase 373,148.42,yes,approved
+DEMO-0374,2026-08-14,PERSON-006,Finance,Training,Fictional training purchase 374,525.55,no,approved
+DEMO-0375,2026-08-15,PERSON-007,Finance,Office Supplies,Fictional office supplies purchase 375,111.91,yes,approved
+DEMO-0376,2026-08-16,PERSON-008,Finance,Travel,Fictional travel purchase 376,391.00,yes,approved
+DEMO-0377,2026-08-17,PERSON-001,Finance,Meals,Fictional meals purchase 377,177.61,yes,approved
+DEMO-0378,2026-08-18,PERSON-002,Finance,Software,Fictional software purchase 378,335.16,yes,pending
+DEMO-0379,2026-08-19,PERSON-003,Finance,Training,Fictional training purchase 379,239.57,yes,approved
+DEMO-0380,2026-08-20,PERSON-004,Finance,Office Supplies,Fictional office supplies purchase 380,16.32,yes,approved
+DEMO-0381,2026-08-01,PERSON-011,People,Travel,Fictional travel purchase 381,165.97,yes,approved
+DEMO-0382,2026-08-02,PERSON-012,People,Meals,Fictional meals purchase 382,150.79,yes,approved
+DEMO-0383,2026-08-03,PERSON-013,People,Software,Fictional software purchase 383,196.32,yes,approved
+DEMO-0384,2026-08-04,PERSON-014,People,Training,Fictional training purchase 384,103.89,yes,approved
+DEMO-0385,2026-08-05,PERSON-015,People,Office Supplies,Fictional office supplies purchase 385,8.58,no,approved
+DEMO-0386,2026-08-06,PERSON-016,People,Travel,Fictional travel purchase 386,482.19,yes,approved
+DEMO-0387,2026-08-07,PERSON-017,People,Meals,Fictional meals purchase 387,54.86,yes,pending
+DEMO-0387,2026-08-08,PERSON-018,People,Software,Fictional software purchase 388,186.67,yes,approved
+DEMO-0389,2026-08-09,PERSON-011,People,Training,Fictional training purchase 389,180.89,yes,approved
+DEMO-0390,2026-08-10,PERSON-012,People,Office Supplies,Fictional office supplies purchase 390,129.44,yes,approved
+DEMO-0391,2026-08-11,PERSON-013,People,Travel,Fictional travel purchase 391,624.12,yes,approved
+DEMO-0392,2026-08-12,PERSON-014,People,Meals,Fictional meals purchase 392,152.14,yes,approved
+DEMO-0393,2026-08-13,PERSON-015,People,Software,Fictional software purchase 393,382.59,yes,approved
+DEMO-0394,2026-08-14,PERSON-016,People,Training,Fictional training purchase 394,81.33,yes,approved
+DEMO-0395,2026-08-15,PERSON-017,People,Office Supplies,Fictional office supplies purchase 395,not recorded,yes,approved
+DEMO-0396,2026-08-16,PERSON-018,People,Travel,Fictional travel purchase 396,143.62,no,pending
+DEMO-0397,2026-08-17,PERSON-011,People,Meals,Fictional meals purchase 397,60.84,yes,approved
+DEMO-0398,2026-08-18,PERSON-012,People,Software,Fictional software purchase 398,372.55,yes,approved
+DEMO-0399,2026-08-19,PERSON-013,People,Training,Fictional training purchase 399,98.61,yes,approved
+DEMO-0400,2026-08-20,PERSON-014,People,Office Supplies,Fictional office supplies purchase 400,68.49,yes,approved
+DEMO-0401,2026-08-01,PERSON-021,Operations,Travel,Fictional travel purchase 401,808.50,yes,approved
+DEMO-0402,2026-08-02,PERSON-022,Operations,Meals,Fictional meals purchase 402,-60.52,yes,approved
+DEMO-0403,2026-08-03,PERSON-023,Operations,Software,Fictional software purchase 403,296.66,yes,approved
+DEMO-0404,2026-08-04,PERSON-024,Operations,Training,Fictional training purchase 404,158.52,yes,approved
+DEMO-0405,2026-08-05,PERSON-025,Operations,Office Supplies,Fictional office supplies purchase 405,14.85,yes,pending
+DEMO-0406,2026-08-06,PERSON-026,Operations,Travel,Fictional travel purchase 406,449.04,yes,approved
+DEMO-0407,2026-08-07,PERSON-027,Operations,Meals,Fictional meals purchase 407,131.48,no,approved
+DEMO-0408,2026-08-08,PERSON-028,Operations,Software,Fictional software purchase 408,41.14,yes,approved
+DEMO-0409,2026-08-09,PERSON-021,Operations,Training,Fictional training purchase 409,309.49,yes,approved
+DEMO-0410,2026-08-10,PERSON-022,Operations,Office Supplies,Fictional office supplies purchase 410,42.41,yes,approved
+DEMO-0411,2026-08-11,PERSON-023,Operations,Travel,Fictional travel purchase 411,372.06,yes,approved
+DEMO-0412,2026-08-12,PERSON-024,Operations,Meals,Fictional meals purchase 412,45.68,yes,approved
+DEMO-0413,2026-08-13,PERSON-025,Operations,Software,Fictional software purchase 413,246.78,yes,approved
+DEMO-0414,2026-08-14,PERSON-026,Operations,Training,Fictional training purchase 414,586.25,yes,pending
+DEMO-0415,2026-08-15,PERSON-027,Operations,Office Supplies,Fictional office supplies purchase 415,99.73,yes,approved
+DEMO-0416,2026-08-16,PERSON-028,Operations,Travel,Fictional travel purchase 416,577.64,yes,approved
+DEMO-0417,2026-08-17,PERSON-021,Operations,Meals,Fictional meals purchase 417,62.64,yes,approved
+DEMO-0418,2026-08-18,PERSON-022,Operations,Software,Fictional software purchase 418,170.14,no,approved
+DEMO-0419,2026-08-19,PERSON-023,Operations,Training,Fictional training purchase 419,641.62,yes,approved
+DEMO-0420,2026-08-20,PERSON-024,Operations,Office Supplies,Fictional office supplies purchase 420,34.62,yes,approved
+DEMO-0421,2026-08-01,PERSON-031,Sales,Travel,Fictional travel purchase 421,277.06,yes,approved
+DEMO-0422,2026-08-02,PERSON-032,Sales,Meals,Fictional meals purchase 422,147.10,yes,approved
+DEMO-0423,2026-08-03,PERSON-033,Sales,Software,Fictional software purchase 423,31.24,yes,pending
+DEMO-0424,2026-08-04,PERSON-034,Sales,Training,Fictional training purchase 424,,yes,approved
+DEMO-0425,2026-08-05,PERSON-035,Sales,Office Supplies,Fictional office supplies purchase 425,128.67,yes,approved
+DEMO-0426,2026-08-06,PERSON-036,Sales,Travel,Fictional travel purchase 426,480.40,yes,approved
+DEMO-0427,2026-08-07,PERSON-037,Sales,Meals,Fictional meals purchase 427,146.91,yes,approved
+DEMO-0428,2026-08-08,PERSON-038,Sales,Software,Fictional software purchase 428,177.63,yes,approved
+DEMO-0429,2026-08-09,PERSON-031,Sales,Training,Fictional training purchase 429,249.85,no,approved
+DEMO-0430,2026-08-10,PERSON-032,Sales,Office Supplies,Fictional office supplies purchase 430,34.08,yes,approved
+DEMO-0431,2026-08-11,PERSON-033,Sales,Travel,Fictional travel purchase 431,186.68,yes,approved
+DEMO-0432,2026-08-12,PERSON-034,Sales,Meals,Fictional meals purchase 432,137.35,yes,pending
+DEMO-0433,2026-08-13,PERSON-035,Sales,Software,Fictional software purchase 433,40.37,yes,approved
+DEMO-0434,2026-08-14,PERSON-036,Sales,Training,Fictional training purchase 434,637.68,yes,approved
+DEMO-0435,2026-08-15,PERSON-037,Sales,Office Supplies,Fictional office supplies purchase 435,85.11,yes,approved
+DEMO-0436,2026-08-16,PERSON-038,Sales,Travel,Fictional travel purchase 436,336.54,yes,approved
+DEMO-0437,2026-08-17,PERSON-031,Sales,Meals,Fictional meals purchase 437,77.39,yes,approved
+DEMO-0438,2026-08-18,PERSON-032,Sales,Software,Fictional software purchase 438,316.66,yes,approved
+DEMO-0439,2026-08-19,PERSON-033,Sales,Training,Fictional training purchase 439,304.15,yes,approved
+DEMO-0440,2026-08-20,PERSON-034,Sales,Office Supplies,Fictional office supplies purchase 440,58.00,no,approved
+DEMO-0441,2026-08-01,PERSON-041,Technology,Travel,Fictional travel purchase 441,343.31,yes,pending
+DEMO-0442,2026-08-02,PERSON-042,Technology,Meals,Fictional meals purchase 442,85.04,yes,approved
+DEMO-0443,2026-08-03,PERSON-043,Technology,Software,Fictional software purchase 443,30.50,yes,approved
+DEMO-0444,2026-08-04,PERSON-044,Technology,Training,Fictional training purchase 444,507.55,yes,approved
+DEMO-0445,2026-08-05,PERSON-045,Technology,Office Supplies,Fictional office supplies purchase 445,39.64,yes,approved
+DEMO-0446,2026-08-06,PERSON-046,Technology,Travel,Fictional travel purchase 446,567.27,yes,approved
+DEMO-0447,2026-08-07,PERSON-047,Technology,Meals,Fictional meals purchase 447,119.56,yes,approved
+DEMO-0448,2026-08-08,PERSON-048,Technology,Software,Fictional software purchase 448,197.58,yes,approved
+DEMO-0449,2026-08-09,PERSON-041,Technology,Training,Fictional training purchase 449,641.46,yes,approved
+DEMO-0450,2026-08-10,PERSON-042,Technology,Office Supplies,Fictional office supplies purchase 450,19.37,yes,pending
+DEMO-0451,2026-08-11,PERSON-043,Technology,Travel,Fictional travel purchase 451,410.85,no,approved
+DEMO-0452,2026-08-12,PERSON-044,Technology,Meals,Fictional meals purchase 452,127.06,yes,approved
+DEMO-0453,2026-08-13,PERSON-045,Technology,Software,Fictional software purchase 453,348.84,yes,approved
+DEMO-0454,2026-08-14,PERSON-046,Technology,Training,Fictional training purchase 454,336.93,yes,approved
+DEMO-0455,2026-08-15,PERSON-047,Technology,Office Supplies,Fictional office supplies purchase 455,119.33,yes,approved
+DEMO-0456,2026-08-16,PERSON-048,Technology,Travel,Fictional travel purchase 456,747.82,yes,approved
+DEMO-0457,2026-08-17,PERSON-041,Technology,Meals,Fictional meals purchase 457,120.51,yes,approved
+DEMO-0458,2026-08-18,PERSON-042,Technology,Software,Fictional software purchase 458,33.08,yes,approved
+DEMO-0459,2026-08-19,PERSON-043,Technology,Training,Fictional training purchase 459,150.59,yes,pending
+DEMO-0460,2026-08-20,PERSON-044,Technology,Office Supplies,Fictional office supplies purchase 460,50.79,yes,approved
+DEMO-0461,2026-08-01,PERSON-051,Marketing,Travel,Fictional travel purchase 461,279.05,yes,approved
+DEMO-0462,2026-08-02,PERSON-052,Marketing,Meals,Fictional meals purchase 462,98.98,no,approved
+DEMO-0463,2026-08-03,PERSON-053,Marketing,Software,Fictional software purchase 463,40.07,yes,approved
+DEMO-0464,2026-08-04,PERSON-054,Marketing,Training,Fictional training purchase 464,146.04,yes,approved
+DEMO-0465,2026-08-05,PERSON-055,Marketing,Office Supplies,Fictional office supplies purchase 465,105.74,yes,approved
+DEMO-0466,2026-08-06,PERSON-056,Marketing,Travel,Fictional travel purchase 466,614.59,yes,approved
+DEMO-0467,2026-08-07,PERSON-057,Marketing,Meals,Fictional meals purchase 467,125.27,yes,approved
+DEMO-0468,2026-08-08,PERSON-058,Marketing,Software,Fictional software purchase 468,220.57,yes,pending
+DEMO-0469,2026-08-09,PERSON-051,Marketing,Training,Fictional training purchase 469,-360.99,yes,approved
+DEMO-0470,2026-08-10,PERSON-052,Marketing,Office Supplies,Fictional office supplies purchase 470,107.32,yes,approved
+DEMO-0471,2026-08-11,PERSON-053,Marketing,Travel,Fictional travel purchase 471,715.33,yes,approved
+DEMO-0472,2026-08-12,PERSON-054,Marketing,Meals,Fictional meals purchase 472,49.89,yes,approved
+DEMO-0473,2026-08-13,PERSON-055,Marketing,Software,Fictional software purchase 473,267.44,no,approved
+DEMO-0474,2026-08-14,PERSON-056,Marketing,Training,Fictional training purchase 474,not recorded,yes,approved
+DEMO-0475,2026-08-15,PERSON-057,Marketing,Office Supplies,Fictional office supplies purchase 475,39.14,yes,approved
+DEMO-0476,2026-08-16,PERSON-058,Marketing,Travel,Fictional travel purchase 476,378.86,yes,approved
+DEMO-0477,2026-08-17,PERSON-051,Marketing,Meals,Fictional meals purchase 477,,yes,pending
+DEMO-0478,2026-08-18,PERSON-052,Marketing,Software,Fictional software purchase 478,300.77,yes,approved
+DEMO-0479,2026-08-19,PERSON-053,Marketing,Training,Fictional training purchase 479,76.10,yes,approved
+DEMO-0480,2026-08-20,PERSON-054,Marketing,Office Supplies,Fictional office supplies purchase 480,93.18,yes,approved
+DEMO-0481,2026-09-01,PERSON-001,Finance,Travel,Fictional travel purchase 481,750.75,yes,approved
+DEMO-0482,2026-09-02,PERSON-002,Finance,Meals,Fictional meals purchase 482,76.56,yes,approved
+DEMO-0483,2026-09-03,PERSON-003,Finance,Software,Fictional software purchase 483,253.69,yes,approved
+DEMO-0484,2026-09-04,PERSON-004,Finance,Training,Fictional training purchase 484,357.65,no,approved
+DEMO-0484,2026-09-05,PERSON-005,Finance,Office Supplies,Fictional office supplies purchase 485,19.46,yes,approved
+DEMO-0486,2026-09-06,PERSON-006,Finance,Travel,Fictional travel purchase 486,477.79,yes,pending
+DEMO-0487,2026-09-07,PERSON-007,Finance,Meals,Fictional meals purchase 487,114.86,yes,approved
+DEMO-0488,2026-09-08,PERSON-008,Finance,Software,Fictional software purchase 488,96.67,yes,approved
+DEMO-0489,2026-09-09,PERSON-001,Finance,Training,Fictional training purchase 489,546.69,yes,approved
+DEMO-0490,2026-09-10,PERSON-002,Finance,Office Supplies,Fictional office supplies purchase 490,57.20,yes,approved
+DEMO-0491,2026-09-11,PERSON-003,Finance,Travel,Fictional travel purchase 491,709.69,yes,approved
+DEMO-0492,2026-09-12,PERSON-004,Finance,Meals,Fictional meals purchase 492,113.34,yes,approved
+DEMO-0493,2026-09-13,PERSON-005,Finance,Software,Fictional software purchase 493,282.64,yes,approved
+DEMO-0494,2026-09-14,PERSON-006,Finance,Training,Fictional training purchase 494,288.76,yes,approved
+DEMO-0495,2026-09-15,PERSON-007,Finance,Office Supplies,Fictional office supplies purchase 495,73.92,no,pending
+DEMO-0496,2026-09-16,PERSON-008,Finance,Travel,Fictional travel purchase 496,432.52,yes,approved
+DEMO-0497,2026-09-17,PERSON-001,Finance,Meals,Fictional meals purchase 497,53.70,yes,approved
+DEMO-0498,2026-09-18,PERSON-002,Finance,Software,Fictional software purchase 498,140.72,yes,approved
+DEMO-0499,2026-09-19,PERSON-003,Finance,Training,Fictional training purchase 499,350.54,yes,approved
+DEMO-0500,2026-09-20,PERSON-004,Finance,Office Supplies,Fictional office supplies purchase 500,116.94,yes,approved
+DEMO-0501,2026-09-01,PERSON-011,People,Travel,Fictional travel purchase 501,541.95,yes,approved
+DEMO-0502,2026-09-02,PERSON-012,People,Meals,Fictional meals purchase 502,69.02,yes,approved
+DEMO-0503,2026-09-03,PERSON-013,People,Software,Fictional software purchase 503,418.38,yes,approved
+DEMO-0504,2026-09-04,PERSON-014,People,Training,Fictional training purchase 504,447.96,yes,pending
+DEMO-0505,2026-09-05,PERSON-015,People,Office Supplies,Fictional office supplies purchase 505,57.30,yes,approved
+DEMO-0506,2026-09-06,PERSON-016,People,Travel,Fictional travel purchase 506,577.25,no,approved
+DEMO-0507,2026-09-07,PERSON-017,People,Meals,Fictional meals purchase 507,12.13,yes,approved
+DEMO-0508,2026-09-08,PERSON-018,People,Software,Fictional software purchase 508,214.14,yes,approved
+DEMO-0509,2026-09-09,PERSON-011,People,Training,Fictional training purchase 509,263.03,yes,approved
+DEMO-0510,2026-09-10,PERSON-012,People,Office Supplies,Fictional office supplies purchase 510,42.43,yes,approved
+DEMO-0511,2026-09-11,PERSON-013,People,Travel,Fictional travel purchase 511,608.46,yes,approved
+DEMO-0512,2026-09-12,PERSON-014,People,Meals,Fictional meals purchase 512,117.59,yes,approved
+DEMO-0513,2026-09-13,PERSON-015,People,Software,Fictional software purchase 513,319.73,yes,pending
+DEMO-0514,2026-09-14,PERSON-016,People,Training,Fictional training purchase 514,364.52,yes,approved
+DEMO-0515,2026-09-15,PERSON-017,People,Office Supplies,Fictional office supplies purchase 515,80.44,yes,approved
+DEMO-0516,2026-09-16,PERSON-018,People,Travel,Fictional travel purchase 516,325.10,yes,approved
+DEMO-0517,2026-09-17,PERSON-011,People,Meals,Fictional meals purchase 517,179.50,no,approved
+DEMO-0518,2026-09-18,PERSON-012,People,Software,Fictional software purchase 518,325.10,yes,approved
+DEMO-0519,2026-09-19,PERSON-013,People,Training,Fictional training purchase 519,595.18,yes,approved
+DEMO-0520,2026-09-20,PERSON-014,People,Office Supplies,Fictional office supplies purchase 520,138.42,yes,approved
+DEMO-0521,2026-09-01,PERSON-021,Operations,Travel,Fictional travel purchase 521,267.41,yes,approved
+DEMO-0522,2026-09-02,PERSON-022,Operations,Meals,Fictional meals purchase 522,39.78,yes,pending
+DEMO-0523,2026-09-03,PERSON-023,Operations,Software,Fictional software purchase 523,200.98,yes,approved
+DEMO-0524,2026-09-04,PERSON-024,Operations,Training,Fictional training purchase 524,412.80,yes,approved
+DEMO-0525,2026-09-05,PERSON-025,Operations,Office Supplies,Fictional office supplies purchase 525,116.76,yes,approved
+DEMO-0526,2026-09-06,PERSON-026,Operations,Travel,Fictional travel purchase 526,484.33,yes,approved
+DEMO-0527,2026-09-07,PERSON-027,Operations,Meals,Fictional meals purchase 527,42.60,yes,approved
+DEMO-0528,2026-09-08,PERSON-028,Operations,Software,Fictional software purchase 528,168.92,no,approved
+DEMO-0529,2026-09-09,PERSON-021,Operations,Training,Fictional training purchase 529,515.92,yes,approved
+DEMO-0530,2026-09-10,PERSON-022,Operations,Office Supplies,Fictional office supplies purchase 530,,yes,approved
+DEMO-0531,2026-09-11,PERSON-023,Operations,Travel,Fictional travel purchase 531,339.44,yes,pending
+DEMO-0532,2026-09-12,PERSON-024,Operations,Meals,Fictional meals purchase 532,77.25,yes,approved
+DEMO-0533,2026-09-13,PERSON-025,Operations,Software,Fictional software purchase 533,111.56,yes,approved
+DEMO-0534,2026-09-14,PERSON-026,Operations,Training,Fictional training purchase 534,91.00,yes,approved
+DEMO-0535,2026-09-15,PERSON-027,Operations,Office Supplies,Fictional office supplies purchase 535,15.57,yes,approved
+DEMO-0536,2026-09-16,PERSON-028,Operations,Travel,Fictional travel purchase 536,-365.92,yes,approved
+DEMO-0537,2026-09-17,PERSON-021,Operations,Meals,Fictional meals purchase 537,167.69,yes,approved
+DEMO-0538,2026-09-18,PERSON-022,Operations,Software,Fictional software purchase 538,415.60,yes,approved
+DEMO-0539,2026-09-19,PERSON-023,Operations,Training,Fictional training purchase 539,631.88,no,approved
+DEMO-0540,2026-09-20,PERSON-024,Operations,Office Supplies,Fictional office supplies purchase 540,133.90,yes,pending
+DEMO-0541,2026-09-01,PERSON-031,Sales,Travel,Fictional travel purchase 541,280.90,yes,approved
+DEMO-0542,2026-09-02,PERSON-032,Sales,Meals,Fictional meals purchase 542,161.23,yes,approved
+DEMO-0543,2026-09-03,PERSON-033,Sales,Software,Fictional software purchase 543,286.60,yes,approved
+DEMO-0544,2026-09-04,PERSON-034,Sales,Training,Fictional training purchase 544,487.72,yes,approved
+DEMO-0545,2026-09-05,PERSON-035,Sales,Office Supplies,Fictional office supplies purchase 545,102.31,yes,approved
+DEMO-0546,2026-09-06,PERSON-036,Sales,Travel,Fictional travel purchase 546,599.70,yes,approved
+DEMO-0547,2026-09-07,PERSON-037,Sales,Meals,Fictional meals purchase 547,137.82,yes,approved
+DEMO-0548,2026-09-08,PERSON-038,Sales,Software,Fictional software purchase 548,338.99,yes,approved
+DEMO-0549,2026-09-09,PERSON-031,Sales,Training,Fictional training purchase 549,336.91,yes,pending
+DEMO-0550,2026-09-10,PERSON-032,Sales,Office Supplies,Fictional office supplies purchase 550,47.97,no,approved
+DEMO-0551,2026-09-11,PERSON-033,Sales,Travel,Fictional travel purchase 551,476.84,yes,approved
+DEMO-0552,2026-09-12,PERSON-034,Sales,Meals,Fictional meals purchase 552,13.81,yes,approved
+DEMO-0553,2026-09-13,PERSON-035,Sales,Software,Fictional software purchase 553,not recorded,yes,approved
+DEMO-0554,2026-09-14,PERSON-036,Sales,Training,Fictional training purchase 554,585.14,yes,approved
+DEMO-0555,2026-09-15,PERSON-037,Sales,Office Supplies,Fictional office supplies purchase 555,77.65,yes,approved
+DEMO-0556,2026-09-16,PERSON-038,Sales,Travel,Fictional travel purchase 556,663.66,yes,approved
+DEMO-0557,2026-09-17,PERSON-031,Sales,Meals,Fictional meals purchase 557,69.63,yes,approved
+DEMO-0558,2026-09-18,PERSON-032,Sales,Software,Fictional software purchase 558,354.44,yes,pending
+DEMO-0559,2026-09-19,PERSON-033,Sales,Training,Fictional training purchase 559,379.44,yes,approved
+DEMO-0560,2026-09-20,PERSON-034,Sales,Office Supplies,Fictional office supplies purchase 560,16.22,yes,approved
+DEMO-0561,2026-09-01,PERSON-041,Technology,Travel,Fictional travel purchase 561,775.60,no,approved
+DEMO-0562,2026-09-02,PERSON-042,Technology,Meals,Fictional meals purchase 562,93.65,yes,approved
+DEMO-0563,2026-09-03,PERSON-043,Technology,Software,Fictional software purchase 563,94.53,yes,approved
+DEMO-0564,2026-09-04,PERSON-044,Technology,Training,Fictional training purchase 564,374.14,yes,approved
+DEMO-0565,2026-09-05,PERSON-045,Technology,Office Supplies,Fictional office supplies purchase 565,29.84,yes,approved
+DEMO-0566,2026-09-06,PERSON-046,Technology,Travel,Fictional travel purchase 566,654.01,yes,approved
+DEMO-0567,2026-09-07,PERSON-047,Technology,Meals,Fictional meals purchase 567,115.97,yes,pending
+DEMO-0568,2026-09-08,PERSON-048,Technology,Software,Fictional software purchase 568,305.04,yes,approved
+DEMO-0569,2026-09-09,PERSON-041,Technology,Training,Fictional training purchase 569,476.50,yes,approved
+DEMO-0570,2026-09-10,PERSON-042,Technology,Office Supplies,Fictional office supplies purchase 570,125.84,yes,approved
+DEMO-0571,2026-09-11,PERSON-043,Technology,Travel,Fictional travel purchase 571,706.62,yes,approved
+DEMO-0572,2026-09-12,PERSON-044,Technology,Meals,Fictional meals purchase 572,151.83,no,approved
+DEMO-0573,2026-09-13,PERSON-045,Technology,Software,Fictional software purchase 573,374.05,yes,approved
+DEMO-0574,2026-09-14,PERSON-046,Technology,Training,Fictional training purchase 574,367.23,yes,approved
+DEMO-0575,2026-09-15,PERSON-047,Technology,Office Supplies,Fictional office supplies purchase 575,34.07,yes,approved
+DEMO-0576,2026-09-16,PERSON-048,Technology,Travel,Fictional travel purchase 576,667.16,yes,pending
+DEMO-0577,2026-09-17,PERSON-041,Technology,Meals,Fictional meals purchase 577,159.47,yes,approved
+DEMO-0578,2026-09-18,PERSON-042,Technology,Software,Fictional software purchase 578,184.86,yes,approved
+DEMO-0579,2026-09-19,PERSON-043,Technology,Training,Fictional training purchase 579,567.68,yes,approved
+DEMO-0580,2026-09-20,PERSON-044,Technology,Office Supplies,Fictional office supplies purchase 580,48.50,yes,approved
+DEMO-0581,2026-09-01,PERSON-051,Marketing,Travel,Fictional travel purchase 581,408.47,yes,approved
+DEMO-0581,2026-09-02,PERSON-052,Marketing,Meals,Fictional meals purchase 582,170.79,yes,approved
+DEMO-0583,2026-09-03,PERSON-053,Marketing,Software,Fictional software purchase 583,,no,approved
+DEMO-0584,2026-09-04,PERSON-054,Marketing,Training,Fictional training purchase 584,254.96,yes,approved
+DEMO-0585,2026-09-05,PERSON-055,Marketing,Office Supplies,Fictional office supplies purchase 585,80.06,yes,pending
+DEMO-0586,2026-09-06,PERSON-056,Marketing,Travel,Fictional travel purchase 586,146.55,yes,approved
+DEMO-0587,2026-09-07,PERSON-057,Marketing,Meals,Fictional meals purchase 587,105.62,yes,approved
+DEMO-0588,2026-09-08,PERSON-058,Marketing,Software,Fictional software purchase 588,168.67,yes,approved
+DEMO-0589,2026-09-09,PERSON-051,Marketing,Training,Fictional training purchase 589,253.07,yes,approved
+DEMO-0590,2026-09-10,PERSON-052,Marketing,Office Supplies,Fictional office supplies purchase 590,63.02,yes,approved
+DEMO-0591,2026-09-11,PERSON-053,Marketing,Travel,Fictional travel purchase 591,464.04,yes,approved
+DEMO-0592,2026-09-12,PERSON-054,Marketing,Meals,Fictional meals purchase 592,38.40,yes,approved
+DEMO-0593,2026-09-13,PERSON-055,Marketing,Software,Fictional software purchase 593,105.68,yes,approved
+DEMO-0594,2026-09-14,PERSON-056,Marketing,Training,Fictional training purchase 594,173.84,no,pending
+DEMO-0595,2026-09-15,PERSON-057,Marketing,Office Supplies,Fictional office supplies purchase 595,45.88,yes,approved
+DEMO-0596,2026-09-16,PERSON-058,Marketing,Travel,Fictional travel purchase 596,547.05,yes,approved
+DEMO-0597,2026-09-17,PERSON-051,Marketing,Meals,Fictional meals purchase 597,62.07,yes,approved
+DEMO-0598,2026-09-18,PERSON-052,Marketing,Software,Fictional software purchase 598,155.21,yes,approved
+DEMO-0599,2026-09-19,PERSON-053,Marketing,Training,Fictional training purchase 599,117.09,yes,approved
+DEMO-0600,2026-09-20,PERSON-054,Marketing,Office Supplies,Fictional office supplies purchase 600,75.97,yes,approved
+DEMO-0601,2026-10-01,PERSON-001,Finance,Travel,Fictional travel purchase 601,579.24,yes,approved
+DEMO-0602,2026-10-02,PERSON-002,Finance,Meals,Fictional meals purchase 602,120.42,yes,approved
+DEMO-0603,2026-10-03,PERSON-003,Finance,Software,Fictional software purchase 603,-370.60,yes,pending
+DEMO-0604,2026-10-04,PERSON-004,Finance,Training,Fictional training purchase 604,380.34,yes,approved
+DEMO-0605,2026-10-05,PERSON-005,Finance,Office Supplies,Fictional office supplies purchase 605,76.12,no,approved
+DEMO-0606,2026-10-06,PERSON-006,Finance,Travel,Fictional travel purchase 606,126.61,yes,approved
+DEMO-0607,2026-10-07,PERSON-007,Finance,Meals,Fictional meals purchase 607,79.77,yes,approved
+DEMO-0608,2026-10-08,PERSON-008,Finance,Software,Fictional software purchase 608,290.34,yes,approved
+DEMO-0609,2026-10-09,PERSON-001,Finance,Training,Fictional training purchase 609,330.24,yes,approved
+DEMO-0610,2026-10-10,PERSON-002,Finance,Office Supplies,Fictional office supplies purchase 610,134.12,yes,approved
+DEMO-0611,2026-10-11,PERSON-003,Finance,Travel,Fictional travel purchase 611,810.56,yes,approved
+DEMO-0612,2026-10-12,PERSON-004,Finance,Meals,Fictional meals purchase 612,18.40,yes,pending
+DEMO-0613,2026-10-13,PERSON-005,Finance,Software,Fictional software purchase 613,392.28,yes,approved
+DEMO-0614,2026-10-14,PERSON-006,Finance,Training,Fictional training purchase 614,324.28,yes,approved
+DEMO-0615,2026-10-15,PERSON-007,Finance,Office Supplies,Fictional office supplies purchase 615,86.14,yes,approved
+DEMO-0616,2026-10-16,PERSON-008,Finance,Travel,Fictional travel purchase 616,52.72,no,approved
+DEMO-0617,2026-10-17,PERSON-001,Finance,Meals,Fictional meals purchase 617,127.26,yes,approved
+DEMO-0618,2026-10-18,PERSON-002,Finance,Software,Fictional software purchase 618,210.69,yes,approved
+DEMO-0619,2026-10-19,PERSON-003,Finance,Training,Fictional training purchase 619,568.79,yes,approved
+DEMO-0620,2026-10-20,PERSON-004,Finance,Office Supplies,Fictional office supplies purchase 620,71.89,yes,approved
+DEMO-0621,2026-10-01,PERSON-011,People,Travel,Fictional travel purchase 621,594.21,yes,pending
+DEMO-0622,2026-10-02,PERSON-012,People,Meals,Fictional meals purchase 622,84.26,yes,approved
+DEMO-0623,2026-10-03,PERSON-013,People,Software,Fictional software purchase 623,334.96,yes,approved
+DEMO-0624,2026-10-04,PERSON-014,People,Training,Fictional training purchase 624,218.80,yes,approved
+DEMO-0625,2026-10-05,PERSON-015,People,Office Supplies,Fictional office supplies purchase 625,52.71,yes,approved
+DEMO-0626,2026-10-06,PERSON-016,People,Travel,Fictional travel purchase 626,616.25,yes,approved
+DEMO-0627,2026-10-07,PERSON-017,People,Meals,Fictional meals purchase 627,171.13,no,approved
+DEMO-0628,2026-10-08,PERSON-018,People,Software,Fictional software purchase 628,34.02,yes,approved
+DEMO-0629,2026-10-09,PERSON-011,People,Training,Fictional training purchase 629,329.84,yes,approved
+DEMO-0630,2026-10-10,PERSON-012,People,Office Supplies,Fictional office supplies purchase 630,63.07,yes,pending
+DEMO-0631,2026-10-11,PERSON-013,People,Travel,Fictional travel purchase 631,574.94,yes,approved
+DEMO-0632,2026-10-12,PERSON-014,People,Meals,Fictional meals purchase 632,not recorded,yes,approved
+DEMO-0633,2026-10-13,PERSON-015,People,Software,Fictional software purchase 633,321.30,yes,approved
+DEMO-0634,2026-10-14,PERSON-016,People,Training,Fictional training purchase 634,158.64,yes,approved
+DEMO-0635,2026-10-15,PERSON-017,People,Office Supplies,Fictional office supplies purchase 635,109.95,yes,approved
+DEMO-0636,2026-10-16,PERSON-018,People,Travel,Fictional travel purchase 636,,yes,approved
+DEMO-0637,2026-10-17,PERSON-011,People,Meals,Fictional meals purchase 637,20.83,yes,approved
+DEMO-0638,2026-10-18,PERSON-012,People,Software,Fictional software purchase 638,273.22,no,approved
+DEMO-0639,2026-10-19,PERSON-013,People,Training,Fictional training purchase 639,462.90,yes,pending
+DEMO-0640,2026-10-20,PERSON-014,People,Office Supplies,Fictional office supplies purchase 640,100.46,yes,approved
+DEMO-0641,2026-10-01,PERSON-021,Operations,Travel,Fictional travel purchase 641,80.52,yes,approved
+DEMO-0642,2026-10-02,PERSON-022,Operations,Meals,Fictional meals purchase 642,39.50,yes,approved
+DEMO-0643,2026-10-03,PERSON-023,Operations,Software,Fictional software purchase 643,295.89,yes,approved
+DEMO-0644,2026-10-04,PERSON-024,Operations,Training,Fictional training purchase 644,163.93,yes,approved
+DEMO-0645,2026-10-05,PERSON-025,Operations,Office Supplies,Fictional office supplies purchase 645,83.64,yes,approved
+DEMO-0646,2026-10-06,PERSON-026,Operations,Travel,Fictional travel purchase 646,283.19,yes,approved
+DEMO-0647,2026-10-07,PERSON-027,Operations,Meals,Fictional meals purchase 647,28.47,yes,approved
+DEMO-0648,2026-10-08,PERSON-028,Operations,Software,Fictional software purchase 648,185.49,yes,pending
+DEMO-0649,2026-10-09,PERSON-021,Operations,Training,Fictional training purchase 649,323.44,no,approved
+DEMO-0650,2026-10-10,PERSON-022,Operations,Office Supplies,Fictional office supplies purchase 650,61.63,yes,approved
+DEMO-0651,2026-10-11,PERSON-023,Operations,Travel,Fictional travel purchase 651,322.42,yes,approved
+DEMO-0652,2026-10-12,PERSON-024,Operations,Meals,Fictional meals purchase 652,160.99,yes,approved
+DEMO-0653,2026-10-13,PERSON-025,Operations,Software,Fictional software purchase 653,229.20,yes,approved
+DEMO-0654,2026-10-14,PERSON-026,Operations,Training,Fictional training purchase 654,296.18,yes,approved
+DEMO-0655,2026-10-15,PERSON-027,Operations,Office Supplies,Fictional office supplies purchase 655,132.71,yes,approved
+DEMO-0656,2026-10-16,PERSON-028,Operations,Travel,Fictional travel purchase 656,541.92,yes,approved
+DEMO-0657,2026-10-17,PERSON-021,Operations,Meals,Fictional meals purchase 657,103.17,yes,pending
+DEMO-0658,2026-10-18,PERSON-022,Operations,Software,Fictional software purchase 658,291.27,yes,approved
+DEMO-0659,2026-10-19,PERSON-023,Operations,Training,Fictional training purchase 659,240.32,yes,approved
+DEMO-0660,2026-10-20,PERSON-024,Operations,Office Supplies,Fictional office supplies purchase 660,21.41,no,approved
+DEMO-0661,2026-10-01,PERSON-031,Sales,Travel,Fictional travel purchase 661,1322.88,yes,approved
+DEMO-0662,2026-10-02,PERSON-032,Sales,Meals,Fictional meals purchase 662,18.35,yes,approved
+DEMO-0663,2026-10-03,PERSON-033,Sales,Software,Fictional software purchase 663,368.51,yes,approved
+DEMO-0664,2026-10-04,PERSON-034,Sales,Training,Fictional training purchase 664,109.13,yes,approved
+DEMO-0665,2026-10-05,PERSON-035,Sales,Office Supplies,Fictional office supplies purchase 665,65.33,yes,approved
+DEMO-0666,2026-10-06,PERSON-036,Sales,Travel,Fictional travel purchase 666,677.78,yes,pending
+DEMO-0667,2026-10-07,PERSON-037,Sales,Meals,Fictional meals purchase 667,34.48,yes,approved
+DEMO-0668,2026-10-08,PERSON-038,Sales,Software,Fictional software purchase 668,41.38,yes,approved
+DEMO-0669,2026-10-09,PERSON-031,Sales,Training,Fictional training purchase 669,569.29,yes,approved
+DEMO-0670,2026-10-10,PERSON-032,Sales,Office Supplies,Fictional office supplies purchase 670,-13.08,yes,approved
+DEMO-0671,2026-10-11,PERSON-033,Sales,Travel,Fictional travel purchase 671,738.22,no,approved
+DEMO-0672,2026-10-12,PERSON-034,Sales,Meals,Fictional meals purchase 672,77.32,yes,approved
+DEMO-0673,2026-10-13,PERSON-035,Sales,Software,Fictional software purchase 673,28.35,yes,approved
+DEMO-0674,2026-10-14,PERSON-036,Sales,Training,Fictional training purchase 674,482.19,yes,approved
+DEMO-0675,2026-10-15,PERSON-037,Sales,Office Supplies,Fictional office supplies purchase 675,32.96,yes,pending
+DEMO-0676,2026-10-16,PERSON-038,Sales,Travel,Fictional travel purchase 676,715.32,yes,approved
+DEMO-0677,2026-10-17,PERSON-031,Sales,Meals,Fictional meals purchase 677,53.36,yes,approved
+DEMO-0678,2026-10-18,PERSON-032,Sales,Software,Fictional software purchase 678,325.35,yes,approved
+DEMO-0678,2026-10-19,PERSON-033,Sales,Training,Fictional training purchase 679,513.73,yes,approved
+DEMO-0680,2026-10-20,PERSON-034,Sales,Office Supplies,Fictional office supplies purchase 680,26.74,yes,approved
+DEMO-0681,2026-10-01,PERSON-041,Technology,Travel,Fictional travel purchase 681,784.20,yes,approved
+DEMO-0682,2026-10-02,PERSON-042,Technology,Meals,Fictional meals purchase 682,83.42,no,approved
+DEMO-0683,2026-10-03,PERSON-043,Technology,Software,Fictional software purchase 683,319.76,yes,approved
+DEMO-0684,2026-10-04,PERSON-044,Technology,Training,Fictional training purchase 684,533.40,yes,pending
+DEMO-0685,2026-10-05,PERSON-045,Technology,Office Supplies,Fictional office supplies purchase 685,49.98,yes,approved
+DEMO-0686,2026-10-06,PERSON-046,Technology,Travel,Fictional travel purchase 686,528.51,yes,approved
+DEMO-0687,2026-10-07,PERSON-047,Technology,Meals,Fictional meals purchase 687,66.98,yes,approved
+DEMO-0688,2026-10-08,PERSON-048,Technology,Software,Fictional software purchase 688,412.07,yes,approved
+DEMO-0689,2026-10-09,PERSON-041,Technology,Training,Fictional training purchase 689,,yes,approved
+DEMO-0690,2026-10-10,PERSON-042,Technology,Office Supplies,Fictional office supplies purchase 690,130.54,yes,approved
+DEMO-0691,2026-10-11,PERSON-043,Technology,Travel,Fictional travel purchase 691,195.12,yes,approved
+DEMO-0692,2026-10-12,PERSON-044,Technology,Meals,Fictional meals purchase 692,65.66,yes,approved
+DEMO-0693,2026-10-13,PERSON-045,Technology,Software,Fictional software purchase 693,218.84,no,pending
+DEMO-0694,2026-10-14,PERSON-046,Technology,Training,Fictional training purchase 694,145.84,yes,approved
+DEMO-0695,2026-10-15,PERSON-047,Technology,Office Supplies,Fictional office supplies purchase 695,102.81,yes,approved
+DEMO-0696,2026-10-16,PERSON-048,Technology,Travel,Fictional travel purchase 696,78.65,yes,approved
+DEMO-0697,2026-10-17,PERSON-041,Technology,Meals,Fictional meals purchase 697,114.22,yes,approved
+DEMO-0698,2026-10-18,PERSON-042,Technology,Software,Fictional software purchase 698,392.35,yes,approved
+DEMO-0699,2026-10-19,PERSON-043,Technology,Training,Fictional training purchase 699,518.90,yes,approved
+DEMO-0700,2026-10-20,PERSON-044,Technology,Office Supplies,Fictional office supplies purchase 700,69.49,yes,approved
+DEMO-0701,2026-10-01,PERSON-051,Marketing,Travel,Fictional travel purchase 701,564.90,yes,approved
+DEMO-0702,2026-10-02,PERSON-052,Marketing,Meals,Fictional meals purchase 702,76.98,yes,pending
+DEMO-0703,2026-10-03,PERSON-053,Marketing,Software,Fictional software purchase 703,64.80,yes,approved
+DEMO-0704,2026-10-04,PERSON-054,Marketing,Training,Fictional training purchase 704,463.03,no,approved
+DEMO-0705,2026-10-05,PERSON-055,Marketing,Office Supplies,Fictional office supplies purchase 705,121.15,yes,approved
+DEMO-0706,2026-10-06,PERSON-056,Marketing,Travel,Fictional travel purchase 706,363.30,yes,approved
+DEMO-0707,2026-10-07,PERSON-057,Marketing,Meals,Fictional meals purchase 707,45.39,yes,approved
+DEMO-0708,2026-10-08,PERSON-058,Marketing,Software,Fictional software purchase 708,212.64,yes,approved
+DEMO-0709,2026-10-09,PERSON-051,Marketing,Training,Fictional training purchase 709,632.24,yes,approved
+DEMO-0710,2026-10-10,PERSON-052,Marketing,Office Supplies,Fictional office supplies purchase 710,120.10,yes,approved
+DEMO-0711,2026-10-11,PERSON-053,Marketing,Travel,Fictional travel purchase 711,not recorded,yes,pending
+DEMO-0712,2026-10-12,PERSON-054,Marketing,Meals,Fictional meals purchase 712,51.66,yes,approved
+DEMO-0713,2026-10-13,PERSON-055,Marketing,Software,Fictional software purchase 713,385.88,yes,approved
+DEMO-0714,2026-10-14,PERSON-056,Marketing,Training,Fictional training purchase 714,587.90,yes,approved
+DEMO-0715,2026-10-15,PERSON-057,Marketing,Office Supplies,Fictional office supplies purchase 715,14.72,no,approved
+DEMO-0716,2026-10-16,PERSON-058,Marketing,Travel,Fictional travel purchase 716,500.08,yes,approved
+DEMO-0717,2026-10-17,PERSON-051,Marketing,Meals,Fictional meals purchase 717,152.37,yes,approved
+DEMO-0718,2026-10-18,PERSON-052,Marketing,Software,Fictional software purchase 718,257.85,yes,approved
+DEMO-0719,2026-10-19,PERSON-053,Marketing,Training,Fictional training purchase 719,120.19,yes,approved
+DEMO-0720,2026-10-20,PERSON-054,Marketing,Office Supplies,Fictional office supplies purchase 720,90.89,yes,pending

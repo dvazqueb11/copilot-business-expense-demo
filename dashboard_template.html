@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business expense explorer | Synthetic demo</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font: 16px/1.5 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; }
+header, main, footer { max-width: 1440px; margin: auto; padding: 24px; }
+header { padding-bottom: 0; }
+h1 { margin: 8px 0; font-size: clamp(1.7rem, 3vw, 2.5rem); }
+h2 { font-size: 1.15rem; margin: 0 0 16px; }
+p { margin: 8px 0; }
+.eyebrow { color: var(--cp-accent); font-weight: 700; letter-spacing: .08em; }
+.muted, footer { color: var(--cp-text-muted); }
+.panel { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; padding: 24px; }
+.filters, .actions { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; }
+label { display: grid; gap: 4px; font-size: .9rem; font-weight: 600; }
+select, input, button { font: inherit; padding: 10px 12px; border: 1px solid var(--cp-border-strong); border-radius: .625rem; background: var(--cp-bg-elevated); color: var(--cp-text); }
+input { width: 140px; }
+button { cursor: pointer; }
+button.primary { background: var(--cp-accent); color: var(--cp-accent-fg); border-color: var(--cp-accent); }
+button.primary:hover { background: var(--cp-accent-hover); }
+:focus-visible { outline: 3px solid var(--cp-accent); outline-offset: 3px; }
+main { display: grid; gap: 24px; }
+.kpis, .charts { display: grid; gap: 16px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.charts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.kpi strong { display: block; font-size: clamp(1.4rem, 2.5vw, 2rem); margin: 8px 0; }
+.kpi span { color: var(--cp-text-muted); }
+.notice { border-left: 4px solid var(--cp-accent); padding: 12px 16px; background: var(--cp-accent-soft); }
+.bar-row { display: grid; grid-template-columns: minmax(90px, 1fr) 2fr 110px; gap: 12px; align-items: center; margin: 12px 0; font-size: .9rem; }
+.track { background: var(--cp-surface-soft); height: 16px; border-radius: .625rem; overflow: hidden; }
+.fill { display: block; height: 100%; background: var(--cp-accent); }
+.money { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.table-wrap { overflow: auto; max-height: 480px; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+caption { text-align: left; color: var(--cp-text-muted); margin-bottom: 12px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--cp-border); vertical-align: top; }
+th { background: var(--cp-surface-soft); position: sticky; top: 0; }
+.over, #error { color: var(--cp-danger); }
+pre { white-space: pre-wrap; font: inherit; }
+code { font-family: Consolas, "Courier New", Courier, monospace; }
+@media (max-width: 800px) { .kpis, .charts { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .kpis, .charts { grid-template-columns: 1fr; } header, main, footer { padding: 16px; } .panel { padding: 16px; } }
+@media print { .filters, .actions { display: none; } .table-wrap { max-height: none; } .panel { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">BUSINESS USERS / COPILOT PRACTICE LAB</div>
+  <h1>From expense rows to business decisions</h1>
+  <p class="muted">Entirely fictional data. Offline, no accounts, no uploads, no external libraries.</p>
+</header>
+<main>
+  <noscript><p class="notice">Enable JavaScript to view this interactive dashboard. The Python report works without it.</p></noscript>
+  <section class="panel">
+    <h2>Explore a business question</h2>
+    <form id="filters" class="filters">
+      <label>Month<select id="month"><option value="">All months</option></select></label>
+      <label>Department<select id="department"><option value="">All departments</option></select></label>
+      <label>Meal limit (USD)<input id="meal" type="number" min="0" max="1000000" step="0.01" value="100" required></label>
+      <label>Travel limit (USD)<input id="travel" type="number" min="0" max="1000000" step="0.01" value="400" required></label>
+      <button class="primary" type="submit">Apply scenario</button>
+      <button type="reset">Reset</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <p class="muted">Thresholds are illustrative, not company policy. Changing them does not change recorded spend or approve expenses.</p>
+  </section>
+  <div id="status" role="status" aria-live="polite"></div>
+  <section class="kpis" aria-label="Key figures">
+    <div class="panel kpi"><span>Net recorded spend</span><strong id="spend"></strong><small>USD, credits included</small></div>
+    <div class="panel kpi"><span>Rows with valid amounts</span><strong id="valid"></strong><small id="row-count"></small></div>
+    <div class="panel kpi"><span>Expenses needing review</span><strong id="review-count"></strong><small>Distinct rows, not rule count</small></div>
+    <div class="panel kpi"><span>Over-budget month / teams</span><strong id="over-count"></strong><small>Positive variance = over budget</small></div>
+  </section>
+  <section class="charts">
+    <div class="panel"><h2>Spend by category</h2><div id="category-chart"></div></div>
+    <div class="panel"><h2>Spend by department</h2><div id="department-chart"></div></div>
+    <div class="panel"><h2>Monthly net spend</h2><div id="month-chart"></div></div>
+    <div class="panel"><h2>Executive briefing draft</h2><pre id="briefing"></pre><button id="download-brief" type="button">Download briefing</button></div>
+  </section>
+  <section class="panel">
+    <h2>Budget versus actual</h2>
+    <p class="muted">Budget grain is one month and department. Missing budgets are unknown, not zero. Invalid-date spend is excluded here.</p>
+    <div class="table-wrap"><table>
+      <caption>Only selected months and departments; budget-only rows are retained.</caption>
+      <thead><tr><th>Month</th><th>Department</th><th>Net spend</th><th>Budget</th><th>Variance</th></tr></thead>
+      <tbody id="budget-body"></tbody>
+    </table></div>
+  </section>
+  <section class="panel">
+    <div class="actions"><h2>Needs review</h2><button id="download-review" type="button">Export selected review CSV</button></div>
+    <p class="muted">Investigate, do not assume wrongdoing. Duplicate IDs, credits, pending and rejected items remain in totals; no automatic deduplication.</p>
+    <div class="table-wrap"><table>
+      <caption id="review-caption"></caption>
+      <thead><tr><th>CSV line / ID</th><th>Date</th><th>Department</th><th>Description</th><th>Amount</th><th>Reasons</th></tr></thead>
+      <tbody id="review-body"></tbody>
+    </table></div>
+  </section>
+  <aside class="notice">
+    <strong>Know what the numbers mean.</strong>
+    Totals exclude invalid amounts, include all approval statuses and retain possible duplicates.
+    Rows with invalid dates remain in all-month spend, but not in monthly charts, month filters or budget comparisons.
+    Rule changes affect the review queue, not actuals. Briefings are deterministic templates, not AI-generated forecasts or verified savings.
+  </aside>
+</main>
+<footer>Synthetic learning material only. No real people, customers, suppliers or company policies. No telemetry or network requests.</footer>
+<script id="demo-data" type="application/json">__DEMO_DATA__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("demo-data").textContent);
+const $ = id => document.getElementById(id);
+const money = cents => new Intl.NumberFormat("en-US", {style: "currency", currency: "USD"}).format(cents / 100);
+let currentReview = [];
+let currentBriefing = "";
+
+function reasons(row, meal, travel) {
+  const result = [...row.issues];
+  if (row.cents !== null) {
+    if (row.category === "Meals" && row.cents > meal) result.push("Meal above example limit");
+    if (row.category === "Travel" && row.cents > travel) result.push("Travel above example limit");
+    if (row.cents < 0) result.push("Refund / credit (verify)");
+  }
+  if (row.receipt === "no") result.push("Missing receipt");
+  if (row.approval === "pending") result.push("Pending approval");
+  if (row.approval === "rejected") result.push("Rejected expense (included; verify)");
+  return result;
+}
+
+function aggregate(rows, key) {
+  const totals = new Map();
+  for (const row of rows) {
+    if (row.cents === null || !row[key]) continue;
+    totals.set(row[key], (totals.get(row[key]) || 0) + row.cents);
+  }
+  return totals;
+}
+
+function bars(id, values, chronological = false) {
+  const container = $(id);
+  container.replaceChildren();
+  const items = [...values].sort(chronological
+    ? (a, b) => a[0].localeCompare(b[0])
+    : (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const maximum = Math.max(1, ...items.map(item => Math.abs(item[1])));
+  if (!items.length) container.textContent = "No valid amounts in this selection.";
+  for (const [label, cents] of items) {
+    const row = document.createElement("div");
+    row.className = "bar-row";
+    const name = document.createElement("span");
+    name.textContent = label;
+    const track = document.createElement("span");
+    track.className = "track";
+    track.setAttribute("aria-hidden", "true");
+    const fill = document.createElement("span");
+    fill.className = "fill";
+    fill.style.width = `${Math.abs(cents) / maximum * 100}%`;
+    track.append(fill);
+    const value = document.createElement("span");
+    value.className = "money";
+    value.textContent = money(cents);
+    row.append(name, track, value);
+    container.append(row);
+  }
+}
+
+function appendRow(body, cells, over = false) {
+  const row = document.createElement("tr");
+  if (over) row.className = "over";
+  for (const cell of cells) {
+    const td = document.createElement("td");
+    td.textContent = cell;
+    row.append(td);
+  }
+  body.append(row);
+}
+
+function render() {
+  if (!$("filters").reportValidity()) return;
+  const meal = Math.round(Number($("meal").value) * 100);
+  const travel = Math.round(Number($("travel").value) * 100);
+  if (!Number.isSafeInteger(meal) || !Number.isSafeInteger(travel) || meal < 0 || travel < 0) {
+    $("error").textContent = "Enter finite, non-negative limits with at most two decimal places.";
+    return;
+  }
+  $("error").textContent = "";
+  const month = $("month").value;
+  const department = $("department").value;
+  const rows = data.records.filter(row => (!month || row.month === month) && (!department || row.department === department));
+  const valid = rows.filter(row => row.cents !== null);
+  const total = valid.reduce((sum, row) => sum + row.cents, 0);
+  currentReview = rows.map(row => ({...row, reasons: reasons(row, meal, travel)})).filter(row => row.reasons.length);
+  const invalidDates = rows.filter(row => !row.month).length;
+  const globalInvalidDates = data.records.filter(row => !row.month).length;
+  $("spend").textContent = money(total);
+  $("valid").textContent = valid.length;
+  $("row-count").textContent = `of ${rows.length} selected rows`;
+  $("review-count").textContent = currentReview.length;
+  $("status").textContent = `${month || "All months"} / ${department || "All departments"} | ${rows.length} rows | ${rows.length - valid.length} invalid amounts excluded | ${invalidDates} invalid dates in selection (${globalInvalidDates} in full dataset).`;
+  bars("category-chart", aggregate(rows, "category"));
+  bars("department-chart", aggregate(rows, "department"));
+  bars("month-chart", aggregate(rows, "month"), true);
+
+  const actuals = new Map();
+  const planned = new Map();
+  const keyOf = row => JSON.stringify([row.month, row.department]);
+  for (const row of valid.filter(row => row.month)) {
+    const key = keyOf(row);
+    actuals.set(key, (actuals.get(key) || 0) + row.cents);
+  }
+  for (const row of data.budgets.filter(row => (!month || row.month === month) && (!department || row.department === department))) {
+    planned.set(keyOf(row), row.cents);
+  }
+  const keys = [...new Set([...actuals.keys(), ...planned.keys()])].sort();
+  let over = 0;
+  let missing = 0;
+  $("budget-body").replaceChildren();
+  for (const key of keys) {
+    const [period, team] = JSON.parse(key);
+    const actual = actuals.get(key) || 0;
+    const budget = planned.get(key);
+    const variance = budget === undefined ? null : actual - budget;
+    if (variance !== null && variance > 0) over++;
+    if (variance === null) missing++;
+    appendRow($("budget-body"), [period, team, money(actual),
+      budget === undefined ? "No budget" : money(budget),
+      variance === null ? "Unknown" : money(variance)], variance !== null && variance > 0);
+  }
+  if (!keys.length) appendRow($("budget-body"), ["No budget or dated spend in this selection."]);
+  $("over-count").textContent = over;
+  $("review-body").replaceChildren();
+  for (const row of currentReview) {
+    appendRow($("review-body"), [`${row.source_line} / ${row.expense_id || "(missing ID)"}`,
+      row.date, row.department, row.description, row.cents === null ? "Invalid amount" : money(row.cents), row.reasons.join("; ")]);
+  }
+  if (!currentReview.length) appendRow($("review-body"), ["No review items in this selection."]);
+  $("review-caption").textContent = `${currentReview.length} selected rows. Source line numbers include the CSV header.`;
+  const categories = [...aggregate(rows, "category")].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const top = categories.length ? `${categories[0][0]} (${money(categories[0][1])})` : "none";
+  currentBriefing = [
+    `SYNTHETIC DATA | ${month || "All months"} | ${department || "All departments"}`,
+    `Net recorded spend is ${money(total)} across ${valid.length} valid amounts (${rows.length} rows). Largest net category: ${top}.`,
+    `${currentReview.length} rows need review using meal > ${money(meal)} and travel > ${money(travel)}, plus quality and workflow checks.`,
+    `${over} month/department pairs are over budget; ${missing} have no budget. ${invalidDates} invalid-date rows are excluded from budget comparisons.`,
+    "Next step: reconcile source lines and receipts before drawing conclusions. Flags are not proof of wrongdoing.",
+    "Caveats: invalid amounts excluded; duplicates, credits and all approval statuses included. Example rules only. No forecast or verified savings."
+  ].join("\n\n");
+  $("briefing").textContent = currentBriefing;
+}
+
+function csvCell(value) {
+  const text = String(value ?? "");
+  // Neutralize spreadsheet formulas, including formulas preceded by whitespace.
+  const safe = /^[\s]*[=+\-@]/.test(text) || /^[\t\r\n]/.test(text) ? "'" + text : text;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+function download(name, text, type) {
+  const url = URL.createObjectURL(new Blob([text], {type}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+for (const [id, values] of [
+  ["month", [...new Set(data.records.map(row => row.month).filter(Boolean))].sort()],
+  ["department", [...new Set(data.records.map(row => row.department))].sort()]
+]) {
+  for (const value of values) $(id).add(new Option(value, value));
+}
+$("filters").addEventListener("submit", event => { event.preventDefault(); render(); });
+$("filters").addEventListener("reset", () => setTimeout(render, 0));
+$("download-brief").addEventListener("click", () => download("synthetic-executive-briefing.txt", currentBriefing, "text/plain;charset=utf-8"));
+$("download-review").addEventListener("click", () => {
+  const fields = ["source_line", "expense_id", "date", "department", "description", "amount", "reasons"];
+  const lines = [fields.map(csvCell).join(","), ...currentReview.map(row =>
+    fields.map(field => csvCell(field === "reasons" ? row.reasons.join("; ") : row[field])).join(","))];
+  download("synthetic-review-queue.csv", lines.join("\r\n"), "text/csv;charset=utf-8");
+});
+render();
+</script>
+</body>
+</html>

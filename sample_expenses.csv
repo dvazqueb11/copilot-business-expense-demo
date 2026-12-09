@@ -1,0 +1,21 @@
+date,employee_id,department,category,description,amount
+2026-10-01,EMP-1001,Finance,Travel,Flight to Atlanta (client offsite),412.50
+2026-10-02,EMP-1002,HR,Training,Online course - interviewing skills,199.00
+2026-10-03,EMP-1003,Security,Software,Password manager - annual seat,48.00
+2026-10-03,EMP-1001,Finance,Meals,Team lunch (4 people),86.40
+2026-10-06,EMP-1004,Legal,Office Supplies,Printer paper and folders,37.25
+2026-10-07,EMP-1005,HR,Travel,Train ticket to regional office,64.00
+2026-10-08,EMP-1002,HR,Meals,Candidate lunch,42.10
+2026-10-09,EMP-1006,Security,Training,Security awareness workshop,350.00
+2026-10-10,EMP-1003,Security,Travel,Hotel - 2 nights (conference),318.00
+2026-10-13,EMP-1004,Legal,Software,E-signature tool - monthly,25.00
+2026-10-14,EMP-1007,Finance,Office Supplies,Desk organizer,19.99
+2026-10-15,EMP-1005,HR,Meals,Onboarding coffee and pastries,58.75
+2026-10-16,EMP-1006,Security,Travel,Taxi to data center visit,
+2026-10-17,EMP-1001,Finance,Software,Spreadsheet add-in license,120.00
+2026-10-20,EMP-1007,Finance,Travel,Mileage reimbursement (120 miles),80.40
+2026-10-21,EMP-1004,Legal,Training,Contract law webinar,95.00
+2026-10-22,EMP-1002,HR,Office Supplies,Name badges,22.50
+2026-10-23,EMP-1003,Security,Meals,Incident review dinner,134.60
+2026-10-24,EMP-1005,HR,Travel,Parking - job fair,18.00
+2026-10-27,EMP-1006,Security,Software,Log viewer - monthly,30.00
